@@ -3030,7 +3030,7 @@
                 },
                 {
                   "name": "zDist",
-                  "ioValue": 15
+                  "ioValue": 8
                 }
               ]
             },
@@ -3058,7 +3058,8 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 0
+                  "ioValue": 0,
+                  "currentEquation": "0"
                 },
                 {
                   "name": "yDist",
@@ -3066,7 +3067,7 @@
                 },
                 {
                   "name": "zDist",
-                  "ioValue": 5
+                  "ioValue": 0
                 }
               ]
             },
@@ -3123,14 +3124,14 @@
                 },
                 {
                   "name": "height",
-                  "ioValue": 15
+                  "ioValue": 20
                 }
               ]
             },
             {
               "atomType": "Difference",
-              "x": 0.503,
-              "y": 0.4234,
+              "x": 0.5389,
+              "y": 0.4298,
               "uniqueID": "id-7156",
               "ioValues": [
                 {
@@ -3145,8 +3146,8 @@
             },
             {
               "atomType": "Rotate",
-              "x": 0.4465,
-              "y": 0.5468,
+              "x": 0.3909,
+              "y": 0.5426,
               "uniqueID": "id-7160",
               "ioValues": [
                 {
@@ -3164,6 +3165,31 @@
                 {
                   "name": "z-axis degrees",
                   "ioValue": 0
+                }
+              ]
+            },
+            {
+              "atomType": "Move",
+              "x": 0.4491,
+              "y": 0.5553,
+              "uniqueID": "id-7170",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "xDist",
+                  "ioValue": 0
+                },
+                {
+                  "name": "yDist",
+                  "ioValue": 0,
+                  "currentEquation": "0"
+                },
+                {
+                  "name": "zDist",
+                  "ioValue": 12
                 }
               ]
             }
@@ -3260,8 +3286,13 @@
               "ap2ID": "id-7156"
             },
             {
-              "ap2Name": "remove",
+              "ap2Name": "geometry",
               "ap1ID": "id-7160",
+              "ap2ID": "id-7170"
+            },
+            {
+              "ap2Name": "remove",
+              "ap1ID": "id-7170",
               "ap2ID": "id-7156"
             }
           ],
