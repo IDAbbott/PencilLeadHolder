@@ -236,22 +236,6 @@
             },
             {
               "atomType": "Extrude",
-              "x": 0.1668,
-              "y": 0.6638,
-              "uniqueID": "id-5377",
-              "ioValues": [
-                {
-                  "name": "geometry",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                  "name": "height",
-                  "ioValue": 5.2
-                }
-              ]
-            },
-            {
-              "atomType": "Extrude",
               "x": 0.1728,
               "y": 0.8319,
               "uniqueID": "id-5381",
@@ -263,30 +247,6 @@
                 {
                   "name": "height",
                   "ioValue": 20
-                }
-              ]
-            },
-            {
-              "atomType": "Move",
-              "x": 0.2695,
-              "y": 0.6745,
-              "uniqueID": "id-5385",
-              "ioValues": [
-                {
-                  "name": "geometry",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                  "name": "xDist",
-                  "ioValue": 0
-                },
-                {
-                  "name": "yDist",
-                  "ioValue": -10
-                },
-                {
-                  "name": "zDist",
-                  "ioValue": 9
                 }
               ]
             },
@@ -533,10 +493,6 @@
                 {
                   "name": "Shape5",
                   "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                  "name": "Shape6",
-                  "ioValue": "__GEOMETRY_INPUT__"
                 }
               ]
             },
@@ -553,7 +509,7 @@
                 },
                 {
                   "name": "factor",
-                  "ioValue": 0.35
+                  "ioValue": 0.37
                 },
                 {
                   "name": "center",
@@ -586,7 +542,7 @@
                     },
                     {
                       "name": "factor",
-                      "ioValue": 0.35
+                      "ioValue": 0.37
                     },
                     {
                       "name": "center",
@@ -682,28 +638,12 @@
             {
               "atomType": "Rectangle",
               "x": 0.0701,
-              "y": 0.6426,
-              "uniqueID": "id-6315",
-              "ioValues": [
-                {
-                  "name": "x length",
-                  "ioValue": 40
-                },
-                {
-                  "name": "y length",
-                  "ioValue": 20
-                }
-              ]
-            },
-            {
-              "atomType": "Rectangle",
-              "x": 0.0701,
               "y": 0.8468,
               "uniqueID": "id-6319",
               "ioValues": [
                 {
                   "name": "x length",
-                  "ioValue": 10.4
+                  "ioValue": 20
                 },
                 {
                   "name": "y length",
@@ -992,21 +932,11 @@
             },
             {
               "ap2Name": "geometry",
-              "ap1ID": "id-5377",
-              "ap2ID": "id-5385"
-            },
-            {
-              "ap2Name": "geometry",
               "ap1ID": "id-5381",
               "ap2ID": "id-5391"
             },
             {
               "ap2Name": "Shape4",
-              "ap1ID": "id-5385",
-              "ap2ID": "id-6225"
-            },
-            {
-              "ap2Name": "Shape5",
               "ap1ID": "id-5391",
               "ap2ID": "id-6225"
             },
@@ -1024,11 +954,6 @@
               "ap2Name": "geometry",
               "ap1ID": "id-6239",
               "ap2ID": "id-3179"
-            },
-            {
-              "ap2Name": "geometry",
-              "ap1ID": "id-6315",
-              "ap2ID": "id-5377"
             },
             {
               "ap2Name": "geometry",
