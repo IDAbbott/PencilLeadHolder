@@ -2997,6 +2997,175 @@
                   "ioValue": "__GEOMETRY_INPUT__"
                 }
               ]
+            },
+            {
+              "atomType": "Circle",
+              "x": 0.1557,
+              "y": 0.4383,
+              "uniqueID": "id-7126",
+              "ioValues": [
+                {
+                  "name": "diameter",
+                  "ioValue": 13
+                }
+              ]
+            },
+            {
+              "atomType": "Move",
+              "x": 0.2519,
+              "y": 0.4628,
+              "uniqueID": "id-7127",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "xDist",
+                  "ioValue": 0
+                },
+                {
+                  "name": "yDist",
+                  "ioValue": 0
+                },
+                {
+                  "name": "zDist",
+                  "ioValue": 15
+                }
+              ]
+            },
+            {
+              "atomType": "Circle",
+              "x": 0.1467,
+              "y": 0.5457,
+              "uniqueID": "id-7128",
+              "ioValues": [
+                {
+                  "name": "diameter",
+                  "ioValue": 10
+                }
+              ]
+            },
+            {
+              "atomType": "Move",
+              "x": 0.2467,
+              "y": 0.5457,
+              "uniqueID": "id-7129",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "xDist",
+                  "ioValue": 0
+                },
+                {
+                  "name": "yDist",
+                  "ioValue": 0
+                },
+                {
+                  "name": "zDist",
+                  "ioValue": 5
+                }
+              ]
+            },
+            {
+              "atomType": "Loft",
+              "x": 0.3276,
+              "y": 0.5149,
+              "uniqueID": "id-7130",
+              "ioValues": [
+                {
+                  "name": "smooth",
+                  "ioValue": false
+                },
+                {
+                  "name": "Shape 1",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape2",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape3",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "smooth",
+                  "ioValue": false
+                },
+                {
+                  "name": "Shape 1",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape2",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape3",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ],
+              "closedSelection": 0
+            },
+            {
+              "atomType": "Extrude",
+              "x": 0.2754,
+              "y": 0.3362,
+              "uniqueID": "id-7152",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "height",
+                  "ioValue": 15
+                }
+              ]
+            },
+            {
+              "atomType": "Difference",
+              "x": 0.503,
+              "y": 0.4234,
+              "uniqueID": "id-7156",
+              "ioValues": [
+                {
+                  "name": "retain",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "remove",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "Rotate",
+              "x": 0.4465,
+              "y": 0.5468,
+              "uniqueID": "id-7160",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "x-axis degrees",
+                  "ioValue": 270
+                },
+                {
+                  "name": "y-axis degrees",
+                  "ioValue": 0
+                },
+                {
+                  "name": "z-axis degrees",
+                  "ioValue": 0
+                }
+              ]
             }
           ],
           "allConnectors": [
@@ -3054,6 +3223,46 @@
               "ap2Name": "number or geometry",
               "ap1ID": "id-7121",
               "ap2ID": "id-3005"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-7126",
+              "ap2ID": "id-7127"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-7126",
+              "ap2ID": "id-7152"
+            },
+            {
+              "ap2Name": "Shape 1",
+              "ap1ID": "id-7127",
+              "ap2ID": "id-7130"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-7128",
+              "ap2ID": "id-7129"
+            },
+            {
+              "ap2Name": "Shape2",
+              "ap1ID": "id-7129",
+              "ap2ID": "id-7130"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-7130",
+              "ap2ID": "id-7160"
+            },
+            {
+              "ap2Name": "retain",
+              "ap1ID": "id-7152",
+              "ap2ID": "id-7156"
+            },
+            {
+              "ap2Name": "remove",
+              "ap1ID": "id-7160",
+              "ap2ID": "id-7156"
             }
           ],
           "fileTypeVersion": 1
