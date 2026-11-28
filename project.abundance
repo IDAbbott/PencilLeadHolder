@@ -2847,8 +2847,8 @@
             },
             {
               "atomType": "Circle",
-              "x": 0.5364,
-              "y": 0.6638,
+              "x": 0.1309,
+              "y": 0.6745,
               "uniqueID": "id-7014",
               "ioValues": [
                 {
@@ -2859,8 +2859,8 @@
             },
             {
               "atomType": "Move",
-              "x": 0.6322,
-              "y": 0.6745,
+              "x": 0.2429,
+              "y": 0.666,
               "uniqueID": "id-7016",
               "ioValues": [
                 {
@@ -2883,8 +2883,8 @@
             },
             {
               "atomType": "Loft",
-              "x": 0.7382,
-              "y": 0.6979,
+              "x": 0.2951,
+              "y": 0.7255,
               "uniqueID": "id-7017",
               "ioValues": [
                 {
@@ -2924,8 +2924,8 @@
             },
             {
               "atomType": "Rotate",
-              "x": 0.8067,
-              "y": 0.6936,
+              "x": 0.3901,
+              "y": 0.7213,
               "uniqueID": "id-7018",
               "ioValues": [
                 {
@@ -2948,8 +2948,8 @@
             },
             {
               "atomType": "Move",
-              "x": 0.8734,
-              "y": 0.7213,
+              "x": 0.5056,
+              "y": 0.7383,
               "uniqueID": "id-7019",
               "ioValues": [
                 {
@@ -2972,8 +2972,8 @@
             },
             {
               "atomType": "Circle",
-              "x": 0.5355,
-              "y": 0.7915,
+              "x": 0.1317,
+              "y": 0.783,
               "uniqueID": "id-7117",
               "ioValues": [
                 {
@@ -3192,6 +3192,22 @@
                   "ioValue": 12
                 }
               ]
+            },
+            {
+              "atomType": "Difference",
+              "x": 0.6356,
+              "y": 0.6553,
+              "uniqueID": "id-7182",
+              "ioValues": [
+                {
+                  "name": "retain",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "remove",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
             }
           ],
           "allConnectors": [
@@ -3211,7 +3227,7 @@
               "ap2ID": "id-6989"
             },
             {
-              "ap2Name": "remove",
+              "ap2Name": "retain",
               "ap1ID": "id-7004",
               "ap2ID": "id-7121"
             },
@@ -3238,7 +3254,7 @@
             {
               "ap2Name": "retain",
               "ap1ID": "id-7019",
-              "ap2ID": "id-7121"
+              "ap2ID": "id-7182"
             },
             {
               "ap2Name": "Shape2",
@@ -3281,9 +3297,14 @@
               "ap2ID": "id-7160"
             },
             {
-              "ap2Name": "retain",
+              "ap2Name": "remove",
               "ap1ID": "id-7152",
               "ap2ID": "id-7156"
+            },
+            {
+              "ap2Name": "remove",
+              "ap1ID": "id-7156",
+              "ap2ID": "id-7182"
             },
             {
               "ap2Name": "geometry",
@@ -3291,9 +3312,14 @@
               "ap2ID": "id-7170"
             },
             {
-              "ap2Name": "remove",
+              "ap2Name": "retain",
               "ap1ID": "id-7170",
               "ap2ID": "id-7156"
+            },
+            {
+              "ap2Name": "remove",
+              "ap1ID": "id-7182",
+              "ap2ID": "id-7121"
             }
           ],
           "fileTypeVersion": 1
