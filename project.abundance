@@ -64,8 +64,8 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.0873,
-          "y": 0.7426,
+          "x": 0.077,
+          "y": 0.8149,
           "uniqueID": "1eb26007-d7bb-4757-8e8d-a296b7638d29",
           "name": "NegSpace",
           "topLevel": false,
@@ -1131,8 +1131,8 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.1457,
-          "y": 0.845,
+          "x": 0.1411,
+          "y": 0.934,
           "uniqueID": "93099069-aceb-4c46-a296-8b3ae8d9e1c9",
           "name": "Stopper",
           "topLevel": false,
@@ -1529,8 +1529,8 @@
         },
         {
           "atomType": "Difference",
-          "x": 0.3191,
-          "y": 0.6979,
+          "x": 0.3268,
+          "y": 0.7638,
           "uniqueID": "a07487b4-48e9-4875-aac0-bef353879de0",
           "ioValues": [
             {
@@ -1545,8 +1545,8 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.1001,
-          "y": 0.6532,
+          "x": 0.0932,
+          "y": 0.7,
           "uniqueID": "f9fbaf8e-8ec6-44fd-8703-ac967d3c439b",
           "name": "MainBody",
           "topLevel": false,
@@ -3454,19 +3454,19 @@
           "ioValues": [
             {
               "name": "diameter",
-              "ioValue": 28
+              "ioValue": 18
             }
           ]
         },
         {
           "atomType": "Circle",
           "x": 0.0992,
-          "y": 0.5468,
+          "y": 0.5021,
           "uniqueID": "id-4147",
           "ioValues": [
             {
               "name": "diameter",
-              "ioValue": 20
+              "ioValue": 13
             }
           ]
         },
@@ -3496,8 +3496,8 @@
         },
         {
           "atomType": "Move",
-          "x": 0.2044,
-          "y": 0.5787,
+          "x": 0.2019,
+          "y": 0.5128,
           "uniqueID": "id-4156",
           "ioValues": [
             {
@@ -3514,7 +3514,7 @@
             },
             {
               "name": "zDist",
-              "ioValue": 5
+              "ioValue": 15
             }
           ]
         },
@@ -3618,8 +3618,8 @@
         },
         {
           "atomType": "Intersection",
-          "x": 0.4919,
-          "y": 0.5149,
+          "x": 0.4953,
+          "y": 0.5085,
           "uniqueID": "id-4187",
           "ioValues": [
             {
