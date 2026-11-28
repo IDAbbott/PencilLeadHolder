@@ -2859,8 +2859,8 @@
             },
             {
               "atomType": "Move",
-              "x": 0.2429,
-              "y": 0.666,
+              "x": 0.2421,
+              "y": 0.6638,
               "uniqueID": "id-7016",
               "ioValues": [
                 {
@@ -2873,7 +2873,8 @@
                 },
                 {
                   "name": "yDist",
-                  "ioValue": 0
+                  "ioValue": 0,
+                  "currentEquation": "0"
                 },
                 {
                   "name": "zDist",
@@ -3022,7 +3023,8 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 0
+                  "ioValue": 0,
+                  "currentEquation": "0"
                 },
                 {
                   "name": "yDist",
@@ -3073,8 +3075,8 @@
             },
             {
               "atomType": "Loft",
-              "x": 0.3276,
-              "y": 0.5149,
+              "x": 0.3311,
+              "y": 0.517,
               "uniqueID": "id-7130",
               "ioValues": [
                 {
