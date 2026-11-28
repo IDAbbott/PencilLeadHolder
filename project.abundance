@@ -2262,8 +2262,8 @@
             },
             {
               "atomType": "Move",
-              "x": 0.7613,
-              "y": 0.3489,
+              "x": 0.574,
+              "y": 0.2447,
               "uniqueID": "id-6989",
               "ioValues": [
                 {
@@ -2286,8 +2286,8 @@
             },
             {
               "atomType": "GitHubMolecule",
-              "x": 0.6056,
-              "y": 0.3106,
+              "x": 0.195,
+              "y": 0.1766,
               "uniqueID": "id-6990",
               "name": "torus",
               "ioValues": [
@@ -2476,8 +2476,8 @@
             },
             {
               "atomType": "GitHubMolecule",
-              "x": 0.6809,
-              "y": 0.3426,
+              "x": 0.3747,
+              "y": 0.183,
               "uniqueID": "id-6998",
               "name": "ScaleCentered",
               "ioValues": [
@@ -2615,8 +2615,8 @@
             },
             {
               "atomType": "GitHubMolecule",
-              "x": 0.8494,
-              "y": 0.3255,
+              "x": 0.7074,
+              "y": 0.317,
               "uniqueID": "id-7004",
               "name": "Label_Bounding_Box",
               "ioValues": [
@@ -2984,7 +2984,7 @@
             },
             {
               "atomType": "Difference",
-              "x": 0.8383,
+              "x": 0.84,
               "y": 0.4383,
               "uniqueID": "id-7121",
               "ioValues": [
@@ -3227,7 +3227,7 @@
               "ap2ID": "id-6989"
             },
             {
-              "ap2Name": "retain",
+              "ap2Name": "remove",
               "ap1ID": "id-7004",
               "ap2ID": "id-7121"
             },
@@ -3317,7 +3317,7 @@
               "ap2ID": "id-7156"
             },
             {
-              "ap2Name": "remove",
+              "ap2Name": "retain",
               "ap1ID": "id-7182",
               "ap2ID": "id-7121"
             }
@@ -3387,11 +3387,11 @@
             },
             {
               "name": "yDist",
-              "ioValue": -21
+              "ioValue": 10
             },
             {
               "name": "zDist",
-              "ioValue": 19
+              "ioValue": 0
             }
           ]
         },
@@ -3641,7 +3641,7 @@
             },
             {
               "name": "yDist",
-              "ioValue": -21
+              "ioValue": 10
             },
             {
               "name": "zDist",
@@ -3723,7 +3723,7 @@
           "y": 0.2085,
           "uniqueID": "id-4708",
           "name": "PositionLock",
-          "value": -21
+          "value": 10
         },
         {
           "atomType": "Rotate",
