@@ -3256,6 +3256,11 @@
             {
               "ap2Name": "retain",
               "ap1ID": "id-7019",
+              "ap2ID": "id-7121"
+            },
+            {
+              "ap2Name": "retain",
+              "ap1ID": "id-7019",
               "ap2ID": "id-7182"
             },
             {
@@ -3317,11 +3322,6 @@
               "ap2Name": "remove",
               "ap1ID": "id-7170",
               "ap2ID": "id-7156"
-            },
-            {
-              "ap2Name": "retain",
-              "ap1ID": "id-7182",
-              "ap2ID": "id-7121"
             }
           ],
           "fileTypeVersion": 1
@@ -3389,7 +3389,7 @@
             },
             {
               "name": "yDist",
-              "ioValue": 10
+              "ioValue": 0
             },
             {
               "name": "zDist",
@@ -3643,7 +3643,7 @@
             },
             {
               "name": "yDist",
-              "ioValue": 10
+              "ioValue": 0
             },
             {
               "name": "zDist",
@@ -3725,7 +3725,7 @@
           "y": 0.2085,
           "uniqueID": "id-4708",
           "name": "PositionLock",
-          "value": 10
+          "value": 0
         },
         {
           "atomType": "Rotate",
@@ -3827,6 +3827,19 @@
             }
           ],
           "closedSelection": 0
+        },
+        {
+          "atomType": "Color",
+          "x": 0.5971,
+          "y": 0.4362,
+          "uniqueID": "id-7190",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ],
+          "selectedColor": "Glass"
         }
       ],
       "allConnectors": [
@@ -3931,14 +3944,14 @@
           "ap2ID": "id-4196"
         },
         {
-          "ap2Name": "Shape2",
+          "ap2Name": "geometry",
           "ap1ID": "id-4187",
-          "ap2ID": "id-3724"
+          "ap2ID": "id-4660"
         },
         {
           "ap2Name": "geometry",
           "ap1ID": "id-4187",
-          "ap2ID": "id-4660"
+          "ap2ID": "id-7190"
         },
         {
           "ap2Name": "geometry",
@@ -3984,6 +3997,11 @@
           "ap2Name": "Shape3",
           "ap1ID": "id-6980",
           "ap2ID": "id-4181"
+        },
+        {
+          "ap2Name": "Shape2",
+          "ap1ID": "id-7190",
+          "ap2ID": "id-3724"
         }
       ],
       "fileTypeVersion": 1
