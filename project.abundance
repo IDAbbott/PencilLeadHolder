@@ -3158,7 +3158,7 @@
                 },
                 {
                   "name": "x-axis degrees",
-                  "ioValue": 270
+                  "ioValue": 0
                 },
                 {
                   "name": "y-axis degrees",
@@ -3191,7 +3191,7 @@
                 },
                 {
                   "name": "zDist",
-                  "ioValue": 12
+                  "ioValue": 8
                 }
               ]
             },
@@ -3790,7 +3790,7 @@
         {
           "atomType": "Loft",
           "x": 0.3157,
-          "y": 0.6362,
+          "y": 0.6213,
           "uniqueID": "id-6980",
           "ioValues": [
             {
