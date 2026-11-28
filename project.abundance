@@ -266,7 +266,7 @@
                 },
                 {
                   "name": "yDist",
-                  "ioValue": -10
+                  "ioValue": 0
                 },
                 {
                   "name": "zDist",
@@ -882,6 +882,145 @@
               "fileTypeVersion": 1,
               "scaleToProjectUnits": true,
               "lastReloadedFromGithubAt": 1795845645895
+            },
+            {
+              "atomType": "Circle",
+              "x": 0.0813,
+              "y": 0.5915,
+              "uniqueID": "id-6940",
+              "ioValues": [
+                {
+                  "name": "diameter",
+                  "ioValue": 10
+                }
+              ]
+            },
+            {
+              "atomType": "Circle",
+              "x": 0.0804,
+              "y": 0.6979,
+              "uniqueID": "id-6943",
+              "ioValues": [
+                {
+                  "name": "diameter",
+                  "ioValue": 4
+                }
+              ]
+            },
+            {
+              "atomType": "Move",
+              "x": 0.1813,
+              "y": 0.5915,
+              "uniqueID": "id-6946",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "xDist",
+                  "ioValue": 0
+                },
+                {
+                  "name": "yDist",
+                  "ioValue": 0
+                },
+                {
+                  "name": "zDist",
+                  "ioValue": 10
+                }
+              ]
+            },
+            {
+              "atomType": "Loft",
+              "x": 0.2549,
+              "y": 0.6638,
+              "uniqueID": "id-6952",
+              "ioValues": [
+                {
+                  "name": "smooth",
+                  "ioValue": false
+                },
+                {
+                  "name": "Shape 1",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape2",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape3",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "smooth",
+                  "ioValue": false
+                },
+                {
+                  "name": "Shape 1",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape2",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape3",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ],
+              "closedSelection": 0
+            },
+            {
+              "atomType": "Rotate",
+              "x": 0.3097,
+              "y": 0.6596,
+              "uniqueID": "id-6958",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "x-axis degrees",
+                  "ioValue": 90
+                },
+                {
+                  "name": "y-axis degrees",
+                  "ioValue": 0,
+                  "currentEquation": "0"
+                },
+                {
+                  "name": "z-axis degrees",
+                  "ioValue": 0
+                }
+              ]
+            },
+            {
+              "atomType": "Move",
+              "x": 0.4097,
+              "y": 0.6596,
+              "uniqueID": "id-6964",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "xDist",
+                  "ioValue": 0
+                },
+                {
+                  "name": "yDist",
+                  "ioValue": 0,
+                  "currentEquation": "0"
+                },
+                {
+                  "name": "zDist",
+                  "ioValue": 10
+                }
+              ]
             }
           ],
           "allConnectors": [
@@ -959,6 +1098,31 @@
               "ap2Name": "geometry",
               "ap1ID": "id-6319",
               "ap2ID": "id-5381"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-6940",
+              "ap2ID": "id-6946"
+            },
+            {
+              "ap2Name": "Shape2",
+              "ap1ID": "id-6943",
+              "ap2ID": "id-6952"
+            },
+            {
+              "ap2Name": "Shape 1",
+              "ap1ID": "id-6946",
+              "ap2ID": "id-6952"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-6952",
+              "ap2ID": "id-6958"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-6958",
+              "ap2ID": "id-6964"
             }
           ],
           "fileTypeVersion": 1
