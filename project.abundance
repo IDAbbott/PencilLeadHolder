@@ -44,10 +44,10 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.1078,
-      "y": 0.3532,
+      "x": 0.1018,
+      "y": 0.3489,
       "uniqueID": 1747782793075,
-      "name": "PLH",
+      "name": "1",
       "topLevel": false,
       "allAtoms": [
         {
@@ -3382,7 +3382,7 @@
             },
             {
               "name": "yDist",
-              "ioValue": 0
+              "ioValue": 10
             },
             {
               "name": "zDist",
@@ -3392,8 +3392,8 @@
         },
         {
           "atomType": "Assembly",
-          "x": 0.6476,
-          "y": 0.2745,
+          "x": 0.6416,
+          "y": 0.2766,
           "uniqueID": "id-3724",
           "ioValues": [
             {
@@ -3636,7 +3636,7 @@
             },
             {
               "name": "yDist",
-              "ioValue": 0
+              "ioValue": 10
             },
             {
               "name": "zDist",
@@ -3714,11 +3714,11 @@
         },
         {
           "atomType": "Constant",
-          "x": 0.1531,
-          "y": 0.2085,
+          "x": 0.1506,
+          "y": 0.2064,
           "uniqueID": "id-4708",
           "name": "PositionLock",
-          "value": 0
+          "value": 10
         },
         {
           "atomType": "Rotate",
