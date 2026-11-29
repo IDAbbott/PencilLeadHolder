@@ -1738,8 +1738,8 @@
                 },
                 {
                   "atomType": "Difference",
-                  "x": 0.6303,
-                  "y": 0.6132,
+                  "x": 0.6305,
+                  "y": 0.6191,
                   "uniqueID": "7c58d01b-4543-4c86-b5b3-9ca35d366d5c",
                   "ioValues": [
                     {
@@ -2103,8 +2103,8 @@
             },
             {
               "atomType": "Assembly",
-              "x": 0.6766,
-              "y": 0.4702,
+              "x": 0.6698,
+              "y": 0.4681,
               "uniqueID": "id-5999",
               "ioValues": [
                 {
@@ -2133,6 +2133,54 @@
                 },
                 {
                   "name": "Shape7",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "Extrude",
+              "x": 0.4602,
+              "y": 0.7894,
+              "uniqueID": "id-7773",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "height",
+                  "ioValue": 30
+                }
+              ]
+            },
+            {
+              "atomType": "Extrude",
+              "x": 0.3687,
+              "y": 0.9277,
+              "uniqueID": "id-7777",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "height",
+                  "ioValue": 30
+                }
+              ]
+            },
+            {
+              "atomType": "Difference",
+              "x": 0.5278,
+              "y": 0.8787,
+              "uniqueID": "id-7781",
+              "ioValues": [
+                {
+                  "name": "retain",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "remove",
                   "ioValue": "__GEOMETRY_INPUT__"
                 }
               ]
@@ -2185,6 +2233,11 @@
               "ap2ID": "0e63decc-41e6-4d85-a5f4-b9ef2967cb79"
             },
             {
+              "ap2Name": "geometry",
+              "ap1ID": "c18aca19-5a7c-4bca-9d03-c78333f1dc3d",
+              "ap2ID": "id-7773"
+            },
+            {
               "ap2Name": "Shape3",
               "ap1ID": "dbe1ce45-85ee-4c56-b36a-66d670164748",
               "ap2ID": "id-5999"
@@ -2200,6 +2253,11 @@
               "ap2ID": "id-288"
             },
             {
+              "ap2Name": "geometry",
+              "ap1ID": "id-282",
+              "ap2ID": "id-7777"
+            },
+            {
               "ap2Name": "Shape7",
               "ap1ID": "id-288",
               "ap2ID": "id-5999"
@@ -2208,6 +2266,16 @@
               "ap2Name": "geometry",
               "ap1ID": "id-5999",
               "ap2ID": "33aed156-69ea-4701-a294-7521c231aec7"
+            },
+            {
+              "ap2Name": "retain",
+              "ap1ID": "id-7773",
+              "ap2ID": "id-7781"
+            },
+            {
+              "ap2Name": "remove",
+              "ap1ID": "id-7777",
+              "ap2ID": "id-7781"
             }
           ],
           "fileTypeVersion": 1
