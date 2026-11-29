@@ -1541,8 +1541,8 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.0932,
-          "y": 0.7106,
+          "x": 0.089,
+          "y": 0.7213,
           "uniqueID": "f9fbaf8e-8ec6-44fd-8703-ac967d3c439b",
           "name": "MainBody",
           "topLevel": false,
@@ -3422,7 +3422,7 @@
           "ioValues": [
             {
               "name": "diameter",
-              "ioValue": 18
+              "ioValue": 20
             }
           ]
         },
@@ -3434,7 +3434,7 @@
           "ioValues": [
             {
               "name": "diameter",
-              "ioValue": 13
+              "ioValue": 15
             }
           ]
         },
