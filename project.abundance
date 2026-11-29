@@ -64,7 +64,7 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.077,
+          "x": 0.0727,
           "y": 0.8149,
           "uniqueID": "1eb26007-d7bb-4757-8e8d-a296b7638d29",
           "name": "NegSpace",
@@ -509,7 +509,7 @@
                 },
                 {
                   "name": "factor",
-                  "ioValue": 0.37
+                  "ioValue": 0.4
                 },
                 {
                   "name": "center",
@@ -542,7 +542,7 @@
                     },
                     {
                       "name": "factor",
-                      "ioValue": 0.37
+                      "ioValue": 0.4
                     },
                     {
                       "name": "center",
@@ -2239,7 +2239,7 @@
         {
           "atomType": "Molecule",
           "x": 0.0573,
-          "y": 0.1638,
+          "y": 0.1596,
           "uniqueID": "id-3003",
           "name": "Lock",
           "topLevel": false,
@@ -2484,7 +2484,7 @@
                 },
                 {
                   "name": "factor",
-                  "ioValue": 0.37
+                  "ioValue": 0.4
                 },
                 {
                   "name": "center",
@@ -2517,7 +2517,7 @@
                     },
                     {
                       "name": "factor",
-                      "ioValue": 0.37
+                      "ioValue": 0.4
                     },
                     {
                       "name": "center",
@@ -3382,7 +3382,7 @@
             },
             {
               "name": "yDist",
-              "ioValue": 10
+              "ioValue": 0
             },
             {
               "name": "zDist",
@@ -3590,8 +3590,8 @@
         },
         {
           "atomType": "Intersection",
-          "x": 0.4953,
-          "y": 0.5085,
+          "x": 0.4902,
+          "y": 0.5,
           "uniqueID": "id-4187",
           "ioValues": [
             {
@@ -3636,7 +3636,7 @@
             },
             {
               "name": "yDist",
-              "ioValue": 10
+              "ioValue": 0
             },
             {
               "name": "zDist",
@@ -3718,7 +3718,7 @@
           "y": 0.2085,
           "uniqueID": "id-4708",
           "name": "PositionLock",
-          "value": 10
+          "value": 0
         },
         {
           "atomType": "Rotate",
