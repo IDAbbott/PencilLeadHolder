@@ -1549,8 +1549,8 @@
           "allAtoms": [
             {
               "atomType": "Extrude",
-              "x": 0.3636,
-              "y": 0.6064,
+              "x": 0.3593,
+              "y": 0.6,
               "uniqueID": "0e63decc-41e6-4d85-a5f4-b9ef2967cb79",
               "ioValues": [
                 {
@@ -1559,7 +1559,7 @@
                 },
                 {
                   "name": "height",
-                  "ioValue": 12
+                  "ioValue": 30
                 }
               ]
             },
@@ -1854,8 +1854,8 @@
                 },
                 {
                   "atomType": "Loft",
-                  "x": 0.3618,
-                  "y": 0.4043,
+                  "x": 0.3576,
+                  "y": 0.4,
                   "uniqueID": "id-4680",
                   "ioValues": [
                     {
@@ -1999,8 +1999,8 @@
             },
             {
               "atomType": "Move",
-              "x": 0.242,
-              "y": 0.6455,
+              "x": 0.2395,
+              "y": 0.6468,
               "uniqueID": "c18aca19-5a7c-4bca-9d03-c78333f1dc3d",
               "ioValues": [
                 {
@@ -2017,7 +2017,7 @@
                 },
                 {
                   "name": "zDist",
-                  "ioValue": 10
+                  "ioValue": 0
                 }
               ]
             },
@@ -2103,8 +2103,8 @@
             },
             {
               "atomType": "Assembly",
-              "x": 0.6698,
-              "y": 0.4681,
+              "x": 0.6689,
+              "y": 0.4617,
               "uniqueID": "id-5999",
               "ioValues": [
                 {
