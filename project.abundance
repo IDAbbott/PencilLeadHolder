@@ -2671,8 +2671,8 @@
             },
             {
               "atomType": "GitHubMolecule",
-              "x": 0.7271,
-              "y": 0.1894,
+              "x": 0.7203,
+              "y": 0.1809,
               "uniqueID": "id-7004",
               "name": "Label_Bounding_Box",
               "ioValues": [
@@ -2933,7 +2933,7 @@
                 },
                 {
                   "name": "zDist",
-                  "ioValue": 8
+                  "ioValue": 10
                 }
               ]
             },
@@ -3040,8 +3040,8 @@
             },
             {
               "atomType": "Difference",
-              "x": 0.8417,
-              "y": 0.4213,
+              "x": 0.8366,
+              "y": 0.417,
               "uniqueID": "id-7121",
               "ioValues": [
                 {
@@ -3102,26 +3102,26 @@
               "ioValues": [
                 {
                   "name": "diameter",
-                  "ioValue": 20
+                  "ioValue": 30
                 }
               ]
             },
             {
               "atomType": "Circle",
-              "x": 0.16,
-              "y": 0.5085,
+              "x": 0.1403,
+              "y": 0.4298,
               "uniqueID": "id-7829",
               "ioValues": [
                 {
                   "name": "diameter",
-                  "ioValue": 14
+                  "ioValue": 12
                 }
               ]
             },
             {
               "atomType": "Extrude",
-              "x": 0.26,
-              "y": 0.5085,
+              "x": 0.2618,
+              "y": 0.4511,
               "uniqueID": "id-7832",
               "ioValues": [
                 {
@@ -3136,8 +3136,8 @@
             },
             {
               "atomType": "Move",
-              "x": 0.3593,
-              "y": 0.5021,
+              "x": 0.3627,
+              "y": 0.4383,
               "uniqueID": "id-7836",
               "ioValues": [
                 {
@@ -3211,7 +3211,7 @@
                 },
                 {
                   "name": "zDist",
-                  "ioValue": -2
+                  "ioValue": 0
                 }
               ]
             }
