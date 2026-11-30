@@ -3022,7 +3022,7 @@
             },
             {
               "atomType": "Difference",
-              "x": 0.7246,
+              "x": 0.7254,
               "y": 0.4277,
               "uniqueID": "id-8503",
               "ioValues": [
@@ -3206,8 +3206,8 @@
             },
             {
               "atomType": "Extrude",
-              "x": 0.2916,
-              "y": 0.4043,
+              "x": 0.2695,
+              "y": 0.3915,
               "uniqueID": "id-9255",
               "ioValues": [
                 {
@@ -3222,8 +3222,8 @@
             },
             {
               "atomType": "Move",
-              "x": 0.3916,
-              "y": 0.4043,
+              "x": 0.4825,
+              "y": 0.4021,
               "uniqueID": "id-9259",
               "ioValues": [
                 {
@@ -3232,15 +3232,66 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 0
+                  "ioValue": 0,
+                  "currentEquation": "0"
                 },
                 {
                   "name": "yDist",
-                  "ioValue": 0
+                  "ioValue": -8,
+                  "currentEquation": "-8"
                 },
                 {
                   "name": "zDist",
+                  "ioValue": 11.2
+                }
+              ]
+            },
+            {
+              "atomType": "Rotate",
+              "x": 0.3747,
+              "y": 0.3957,
+              "uniqueID": "id-9265",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "x-axis degrees",
+                  "ioValue": 90
+                },
+                {
+                  "name": "y-axis degrees",
+                  "ioValue": 0,
+                  "currentEquation": "0"
+                },
+                {
+                  "name": "z-axis degrees",
                   "ioValue": 0
+                }
+              ]
+            },
+            {
+              "atomType": "Assembly",
+              "x": 0.5595,
+              "y": 0.3511,
+              "uniqueID": "id-9271",
+              "ioValues": [
+                {
+                  "name": "makeDisjoint",
+                  "ioValue": true
+                },
+                {
+                  "name": "Shape 1",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape2",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape3",
+                  "ioValue": "__GEOMETRY_INPUT__"
                 }
               ]
             }
@@ -3337,9 +3388,9 @@
               "ap2ID": "id-9246"
             },
             {
-              "ap2Name": "retain",
+              "ap2Name": "Shape 1",
               "ap1ID": "id-9246",
-              "ap2ID": "id-8503"
+              "ap2ID": "id-9271"
             },
             {
               "ap2Name": "geometry",
@@ -3349,7 +3400,22 @@
             {
               "ap2Name": "geometry",
               "ap1ID": "id-9255",
+              "ap2ID": "id-9265"
+            },
+            {
+              "ap2Name": "Shape2",
+              "ap1ID": "id-9259",
+              "ap2ID": "id-9271"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-9265",
               "ap2ID": "id-9259"
+            },
+            {
+              "ap2Name": "retain",
+              "ap1ID": "id-9271",
+              "ap2ID": "id-8503"
             }
           ],
           "fileTypeVersion": 1
@@ -3841,11 +3907,12 @@
             },
             {
               "name": "x-axis degrees",
-              "ioValue": 270
+              "ioValue": 90
             },
             {
               "name": "y-axis degrees",
-              "ioValue": 0
+              "ioValue": 0,
+              "currentEquation": "0"
             },
             {
               "name": "z-axis degrees",
@@ -3873,7 +3940,7 @@
             },
             {
               "name": "zDist",
-              "ioValue": 13
+              "ioValue": 16
             }
           ]
         },
