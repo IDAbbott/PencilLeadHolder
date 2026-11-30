@@ -509,7 +509,7 @@
                 },
                 {
                   "name": "factor",
-                  "ioValue": 0.384
+                  "ioValue": 0.4
                 },
                 {
                   "name": "center",
@@ -542,7 +542,7 @@
                     },
                     {
                       "name": "factor",
-                      "ioValue": 0.384
+                      "ioValue": 0.4
                     },
                     {
                       "name": "center",
@@ -2542,7 +2542,7 @@
                 },
                 {
                   "name": "factor",
-                  "ioValue": 0.384
+                  "ioValue": 0.4
                 },
                 {
                   "name": "center",
@@ -2575,7 +2575,7 @@
                     },
                     {
                       "name": "factor",
-                      "ioValue": 0.384
+                      "ioValue": 0.4
                     },
                     {
                       "name": "center",
@@ -2670,8 +2670,8 @@
             },
             {
               "atomType": "GitHubMolecule",
-              "x": 0.6279,
-              "y": 0.683,
+              "x": 0.6296,
+              "y": 0.6723,
               "uniqueID": "id-7004",
               "name": "Label_Bounding_Box",
               "ioValues": [
