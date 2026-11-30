@@ -3343,8 +3343,8 @@
         },
         {
           "atomType": "Move",
-          "x": 0.3969,
-          "y": 0.1979,
+          "x": 0.3961,
+          "y": 0.1936,
           "uniqueID": "id-3269",
           "ioValues": [
             {
@@ -3657,8 +3657,8 @@
         },
         {
           "atomType": "Rotate",
-          "x": 0.2412,
-          "y": 0.1489,
+          "x": 0.2378,
+          "y": 0.1319,
           "uniqueID": "id-4710",
           "ioValues": [
             {
@@ -3771,8 +3771,8 @@
         },
         {
           "atomType": "Rotate",
-          "x": 0.4833,
-          "y": 0.1213,
+          "x": 0.515,
+          "y": 0.0979,
           "uniqueID": "id-7193",
           "ioValues": [
             {
@@ -3793,6 +3793,48 @@
               "ioValue": 0
             }
           ]
+        },
+        {
+          "atomType": "Move",
+          "x": 0.5971,
+          "y": 0.1702,
+          "uniqueID": "id-7859",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "xDist",
+              "ioValue": 0
+            },
+            {
+              "name": "yDist",
+              "ioValue": 0
+            },
+            {
+              "name": "zDist",
+              "ioValue": 0
+            }
+          ]
+        },
+        {
+          "atomType": "Equation",
+          "x": 0.4021,
+          "y": 0.2766,
+          "uniqueID": "id-7865",
+          "name": "x + y",
+          "ioValues": [
+            {
+              "name": "x",
+              "ioValue": 10
+            },
+            {
+              "name": "y",
+              "ioValue": 1
+            }
+          ],
+          "currentEquation": "x + y"
         }
       ],
       "allConnectors": [
@@ -3912,6 +3954,11 @@
           "ap2ID": "id-3269"
         },
         {
+          "ap2Name": "x",
+          "ap1ID": "id-4708",
+          "ap2ID": "id-7865"
+        },
+        {
           "ap2Name": "geometry",
           "ap1ID": "id-4710",
           "ap2ID": "id-3154"
@@ -3940,6 +3987,11 @@
           "ap2Name": "geometry",
           "ap1ID": "id-7193",
           "ap2ID": "id-3091"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-7193",
+          "ap2ID": "id-7859"
         }
       ],
       "fileTypeVersion": 1
