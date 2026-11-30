@@ -1170,7 +1170,7 @@
                 },
                 {
                   "name": "height",
-                  "ioValue": 2
+                  "ioValue": 4
                 }
               ]
             },
@@ -1186,7 +1186,7 @@
                 },
                 {
                   "name": "height",
-                  "ioValue": 5
+                  "ioValue": 6
                 }
               ]
             },
@@ -2318,8 +2318,8 @@
             },
             {
               "atomType": "Move",
-              "x": 0.4765,
-              "y": 0.1511,
+              "x": 0.4756,
+              "y": 0.1447,
               "uniqueID": "id-6989",
               "ioValues": [
                 {
@@ -3630,14 +3630,14 @@
             },
             {
               "name": "Part Name",
-              "ioValue": "Plugs",
-              "currentEquation": "Plugs"
+              "ioValue": "L_Plugs",
+              "currentEquation": "L_Plugs"
             }
           ],
           "type": null,
           "resolution": 96,
           "importIndex": 0,
-          "partName": "Plugs"
+          "partName": "L_Plugs"
         },
         {
           "atomType": "Export",
