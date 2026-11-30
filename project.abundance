@@ -3821,8 +3821,8 @@
         },
         {
           "atomType": "Export",
-          "x": 0.7784,
-          "y": 0.234,
+          "x": 0.8751,
+          "y": 0.1809,
           "uniqueID": "id-7869",
           "ioValues": [
             {
@@ -3844,14 +3844,14 @@
             },
             {
               "name": "Part Name",
-              "ioValue": "Main",
-              "currentEquation": "Main"
+              "ioValue": "Main+Plug",
+              "currentEquation": "Main+Plug"
             }
           ],
           "type": null,
           "resolution": 96,
           "importIndex": 0,
-          "partName": "Main"
+          "partName": "Main+Plug"
         },
         {
           "atomType": "Assembly",
@@ -3928,11 +3928,6 @@
           "ap2Name": "number or geometry",
           "ap1ID": "id-3724",
           "ap2ID": 1747782793738
-        },
-        {
-          "ap2Name": "geometry",
-          "ap1ID": "id-3724",
-          "ap2ID": "id-7869"
         },
         {
           "ap2Name": "geometry",
@@ -4048,6 +4043,11 @@
           "ap2Name": "Shape 1",
           "ap1ID": "id-7859",
           "ap2ID": "id-7875"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-7875",
+          "ap2ID": "id-7869"
         }
       ],
       "fileTypeVersion": 1
