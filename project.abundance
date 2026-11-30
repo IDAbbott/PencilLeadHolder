@@ -2349,7 +2349,7 @@
               "ioValues": [
                 {
                   "name": "minor radius",
-                  "ioValue": 5.6
+                  "ioValue": 6.5
                 },
                 {
                   "name": "major radius",
@@ -2396,7 +2396,7 @@
                   "ioValues": [
                     {
                       "name": "diameter",
-                      "ioValue": 5.6
+                      "ioValue": 6.5
                     }
                   ]
                 },
@@ -2532,7 +2532,7 @@
             },
             {
               "atomType": "GitHubMolecule",
-              "x": 0.2857,
+              "x": 0.2866,
               "y": 0.1681,
               "uniqueID": "id-6998",
               "name": "ScaleCentered",
@@ -2543,7 +2543,7 @@
                 },
                 {
                   "name": "factor",
-                  "ioValue": 0.47
+                  "ioValue": 0.384
                 },
                 {
                   "name": "center",
@@ -2576,7 +2576,7 @@
                     },
                     {
                       "name": "factor",
-                      "ioValue": 0.47
+                      "ioValue": 0.384
                     },
                     {
                       "name": "center",
@@ -2671,8 +2671,8 @@
             },
             {
               "atomType": "GitHubMolecule",
-              "x": 0.7263,
-              "y": 0.1936,
+              "x": 0.7271,
+              "y": 0.1894,
               "uniqueID": "id-7004",
               "name": "Label_Bounding_Box",
               "ioValues": [
