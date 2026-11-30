@@ -3015,7 +3015,7 @@
             {
               "atomType": "Move",
               "x": 0.5056,
-              "y": 0.7383,
+              "y": 0.7298,
               "uniqueID": "id-7019",
               "ioValues": [
                 {
@@ -3065,26 +3065,9 @@
               ]
             },
             {
-              "atomType": "Rectangle",
-              "x": 0.1429,
-              "y": 0.3915,
-              "uniqueID": "id-7809",
-              "ioValues": [
-                {
-                  "name": "x length",
-                  "ioValue": 10
-                },
-                {
-                  "name": "y length",
-                  "ioValue": 3,
-                  "currentEquation": "3"
-                }
-              ]
-            },
-            {
               "atomType": "Extrude",
-              "x": 0.2403,
-              "y": 0.4021,
+              "x": 0.2549,
+              "y": 0.3553,
               "uniqueID": "id-7813",
               "ioValues": [
                 {
@@ -3099,8 +3082,8 @@
             },
             {
               "atomType": "Move",
-              "x": 0.3403,
-              "y": 0.4021,
+              "x": 0.3413,
+              "y": 0.3872,
               "uniqueID": "id-7817",
               "ioValues": [
                 {
@@ -3114,7 +3097,7 @@
                 },
                 {
                   "name": "yDist",
-                  "ioValue": 7
+                  "ioValue": 0
                 },
                 {
                   "name": "zDist",
@@ -3124,27 +3107,100 @@
             },
             {
               "atomType": "Circle",
-              "x": 0.1523,
-              "y": 0.4809,
+              "x": 0.1557,
+              "y": 0.3681,
               "uniqueID": "id-7823",
               "ioValues": [
                 {
                   "name": "diameter",
-                  "ioValue": 10
+                  "ioValue": 20
                 }
               ]
             },
             {
               "atomType": "Circle",
-              "x": 0.1506,
-              "y": 0.5404,
-              "uniqueID": "id-7826",
+              "x": 0.16,
+              "y": 0.5085,
+              "uniqueID": "id-7829",
               "ioValues": [
                 {
                   "name": "diameter",
-                  "ioValue": 10
+                  "ioValue": 14
                 }
               ]
+            },
+            {
+              "atomType": "Extrude",
+              "x": 0.26,
+              "y": 0.5085,
+              "uniqueID": "id-7832",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "height",
+                  "ioValue": 2.4
+                }
+              ]
+            },
+            {
+              "atomType": "Move",
+              "x": 0.36,
+              "y": 0.5085,
+              "uniqueID": "id-7836",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "xDist",
+                  "ioValue": 0
+                },
+                {
+                  "name": "yDist",
+                  "ioValue": 0
+                },
+                {
+                  "name": "zDist",
+                  "ioValue": 10.6
+                }
+              ]
+            },
+            {
+              "atomType": "Difference",
+              "x": 0.4517,
+              "y": 0.4064,
+              "uniqueID": "id-7842",
+              "ioValues": [
+                {
+                  "name": "retain",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "remove",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "Fusion",
+              "x": 0.5175,
+              "y": 0.5404,
+              "uniqueID": "id-7846",
+              "ioValues": [
+                {
+                  "name": "Shape 1",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape2",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ],
+              "unionType": "Fusion"
             }
           ],
           "allConnectors": [
@@ -3189,9 +3245,9 @@
               "ap2ID": "id-7019"
             },
             {
-              "ap2Name": "retain",
+              "ap2Name": "Shape2",
               "ap1ID": "id-7019",
-              "ap2ID": "id-7121"
+              "ap2ID": "id-7846"
             },
             {
               "ap2Name": "Shape2",
@@ -3205,13 +3261,43 @@
             },
             {
               "ap2Name": "geometry",
-              "ap1ID": "id-7809",
+              "ap1ID": "id-7813",
+              "ap2ID": "id-7817"
+            },
+            {
+              "ap2Name": "retain",
+              "ap1ID": "id-7817",
+              "ap2ID": "id-7842"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-7823",
               "ap2ID": "id-7813"
             },
             {
               "ap2Name": "geometry",
-              "ap1ID": "id-7813",
-              "ap2ID": "id-7817"
+              "ap1ID": "id-7829",
+              "ap2ID": "id-7832"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-7832",
+              "ap2ID": "id-7836"
+            },
+            {
+              "ap2Name": "remove",
+              "ap1ID": "id-7836",
+              "ap2ID": "id-7842"
+            },
+            {
+              "ap2Name": "Shape 1",
+              "ap1ID": "id-7842",
+              "ap2ID": "id-7846"
+            },
+            {
+              "ap2Name": "retain",
+              "ap1ID": "id-7846",
+              "ap2ID": "id-7121"
             }
           ],
           "fileTypeVersion": 1
