@@ -3483,7 +3483,7 @@
             },
             {
               "name": "yDist",
-              "ioValue": 0
+              "ioValue": -10
             },
             {
               "name": "zDist",
@@ -3779,7 +3779,7 @@
           "y": 0.2064,
           "uniqueID": "id-4708",
           "name": "PositionLock",
-          "value": 0
+          "value": -10
         },
         {
           "atomType": "Rotate",
@@ -3936,7 +3936,7 @@
             },
             {
               "name": "yDist",
-              "ioValue": 0
+              "ioValue": -10
             },
             {
               "name": "zDist",
@@ -3946,8 +3946,8 @@
         },
         {
           "atomType": "Export",
-          "x": 0.8751,
-          "y": 0.1809,
+          "x": 0.8785,
+          "y": 0.1787,
           "uniqueID": "id-7869",
           "ioValues": [
             {
