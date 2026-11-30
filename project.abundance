@@ -3296,8 +3296,8 @@
         },
         {
           "atomType": "Export",
-          "x": 0.6801,
-          "y": 0.083,
+          "x": 0.7964,
+          "y": 0.1043,
           "uniqueID": "id-3091",
           "ioValues": [
             {
@@ -3343,8 +3343,8 @@
         },
         {
           "atomType": "Move",
-          "x": 0.3961,
-          "y": 0.1936,
+          "x": 0.4003,
+          "y": 0.2447,
           "uniqueID": "id-3269",
           "ioValues": [
             {
@@ -3367,8 +3367,8 @@
         },
         {
           "atomType": "Assembly",
-          "x": 0.6416,
-          "y": 0.2766,
+          "x": 0.6578,
+          "y": 0.3489,
           "uniqueID": "id-3724",
           "ioValues": [
             {
@@ -3806,35 +3806,76 @@
             },
             {
               "name": "xDist",
-              "ioValue": 0
+              "ioValue": 0,
+              "currentEquation": "0"
             },
             {
               "name": "yDist",
-              "ioValue": 0
+              "ioValue": 10
             },
             {
               "name": "zDist",
-              "ioValue": 0
+              "ioValue": 13
             }
           ]
         },
         {
-          "atomType": "Equation",
-          "x": 0.4021,
-          "y": 0.2766,
-          "uniqueID": "id-7865",
-          "name": "x + y",
+          "atomType": "Export",
+          "x": 0.7784,
+          "y": 0.234,
+          "uniqueID": "id-7869",
           "ioValues": [
             {
-              "name": "x",
-              "ioValue": 10
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
             },
             {
-              "name": "y",
-              "ioValue": 1
+              "name": "File Type",
+              "ioValue": "STEP",
+              "currentEquation": "STEP"
+            },
+            {
+              "name": "Resolution (dpi)",
+              "ioValue": 96
+            },
+            {
+              "name": "STL Tolerance",
+              "ioValue": 0.05
+            },
+            {
+              "name": "Part Name",
+              "ioValue": "Main",
+              "currentEquation": "Main"
             }
           ],
-          "currentEquation": "x + y"
+          "type": null,
+          "resolution": 96,
+          "importIndex": 0,
+          "partName": "Main"
+        },
+        {
+          "atomType": "Assembly",
+          "x": 0.692,
+          "y": 0.1979,
+          "uniqueID": "id-7875",
+          "ioValues": [
+            {
+              "name": "makeDisjoint",
+              "ioValue": true
+            },
+            {
+              "name": "Shape 1",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape2",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape3",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ]
         }
       ],
       "allConnectors": [
@@ -3874,19 +3915,24 @@
           "ap2ID": "id-3269"
         },
         {
+          "ap2Name": "geometry",
+          "ap1ID": "id-3154",
+          "ap2ID": "id-7193"
+        },
+        {
           "ap2Name": "Shape 1",
           "ap1ID": "id-3269",
           "ap2ID": "id-3724"
         },
         {
-          "ap2Name": "geometry",
-          "ap1ID": "id-3269",
-          "ap2ID": "id-7193"
-        },
-        {
           "ap2Name": "number or geometry",
           "ap1ID": "id-3724",
           "ap2ID": 1747782793738
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-3724",
+          "ap2ID": "id-7869"
         },
         {
           "ap2Name": "geometry",
@@ -3954,9 +4000,9 @@
           "ap2ID": "id-3269"
         },
         {
-          "ap2Name": "x",
+          "ap2Name": "yDist",
           "ap1ID": "id-4708",
-          "ap2ID": "id-7865"
+          "ap2ID": "id-7859"
         },
         {
           "ap2Name": "geometry",
@@ -3984,6 +4030,11 @@
           "ap2ID": "id-3724"
         },
         {
+          "ap2Name": "Shape2",
+          "ap1ID": "id-7190",
+          "ap2ID": "id-7875"
+        },
+        {
           "ap2Name": "geometry",
           "ap1ID": "id-7193",
           "ap2ID": "id-3091"
@@ -3992,6 +4043,11 @@
           "ap2Name": "geometry",
           "ap1ID": "id-7193",
           "ap2ID": "id-7859"
+        },
+        {
+          "ap2Name": "Shape 1",
+          "ap1ID": "id-7859",
+          "ap2ID": "id-7875"
         }
       ],
       "fileTypeVersion": 1
