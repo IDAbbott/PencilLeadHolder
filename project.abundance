@@ -1129,7 +1129,7 @@
         {
           "atomType": "Molecule",
           "x": 0.1411,
-          "y": 0.934,
+          "y": 0.9426,
           "uniqueID": "93099069-aceb-4c46-a296-8b3ae8d9e1c9",
           "name": "Stopper",
           "topLevel": false,
@@ -1234,8 +1234,8 @@
             },
             {
               "atomType": "Circle",
-              "x": 0.118,
-              "y": 0.1814,
+              "x": 0.1232,
+              "y": 0.166,
               "uniqueID": "id-1209",
               "ioValues": [
                 {
@@ -1256,7 +1256,7 @@
                 },
                 {
                   "name": "height",
-                  "ioValue": 5
+                  "ioValue": 8
                 }
               ]
             },
@@ -1370,7 +1370,7 @@
                 },
                 {
                   "name": "zDist",
-                  "ioValue": 2
+                  "ioValue": 6
                 }
               ]
             },
@@ -3744,7 +3744,7 @@
         {
           "atomType": "Loft",
           "x": 0.3157,
-          "y": 0.6213,
+          "y": 0.6191,
           "uniqueID": "id-6980",
           "ioValues": [
             {
