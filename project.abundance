@@ -2327,8 +2327,8 @@
             },
             {
               "atomType": "Move",
-              "x": 0.574,
-              "y": 0.2447,
+              "x": 0.4773,
+              "y": 0.1553,
               "uniqueID": "id-6989",
               "ioValues": [
                 {
@@ -2681,8 +2681,8 @@
             },
             {
               "atomType": "GitHubMolecule",
-              "x": 0.7074,
-              "y": 0.317,
+              "x": 0.7263,
+              "y": 0.1936,
               "uniqueID": "id-7004",
               "name": "Label_Bounding_Box",
               "ioValues": [
@@ -3050,8 +3050,8 @@
             },
             {
               "atomType": "Difference",
-              "x": 0.84,
-              "y": 0.4383,
+              "x": 0.8417,
+              "y": 0.4213,
               "uniqueID": "id-7121",
               "ioValues": [
                 {
@@ -3188,8 +3188,8 @@
             },
             {
               "atomType": "Fusion",
-              "x": 0.5175,
-              "y": 0.5404,
+              "x": 0.6031,
+              "y": 0.2851,
               "uniqueID": "id-7846",
               "ioValues": [
                 {
@@ -3206,6 +3206,11 @@
           ],
           "allConnectors": [
             {
+              "ap2Name": "Shape",
+              "ap1ID": "id-6989",
+              "ap2ID": "id-7004"
+            },
+            {
               "ap2Name": "Shape 1",
               "ap1ID": "id-6989",
               "ap2ID": "id-7846"
@@ -3219,11 +3224,6 @@
               "ap2Name": "geometry",
               "ap1ID": "id-6998",
               "ap2ID": "id-6989"
-            },
-            {
-              "ap2Name": "remove",
-              "ap1ID": "id-7004",
-              "ap2ID": "id-7121"
             },
             {
               "ap2Name": "geometry",
@@ -3296,9 +3296,9 @@
               "ap2ID": "id-7846"
             },
             {
-              "ap2Name": "Shape",
+              "ap2Name": "remove",
               "ap1ID": "id-7846",
-              "ap2ID": "id-7004"
+              "ap2ID": "id-7121"
             }
           ],
           "fileTypeVersion": 1
@@ -3589,46 +3589,6 @@
           ]
         },
         {
-          "atomType": "Intersection",
-          "x": 0.491,
-          "y": 0.2617,
-          "uniqueID": "id-4192",
-          "ioValues": [
-            {
-              "name": "geometry1",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "geometry2",
-              "ioValue": "__GEOMETRY_INPUT__"
-            }
-          ]
-        },
-        {
-          "atomType": "Move",
-          "x": 0.4106,
-          "y": 0.3085,
-          "uniqueID": "id-4196",
-          "ioValues": [
-            {
-              "name": "geometry",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "xDist",
-              "ioValue": 0
-            },
-            {
-              "name": "yDist",
-              "ioValue": 10
-            },
-            {
-              "name": "zDist",
-              "ioValue": 0
-            }
-          ]
-        },
-        {
           "atomType": "Export",
           "x": 0.5526,
           "y": 0.8043,
@@ -3820,8 +3780,8 @@
         },
         {
           "atomType": "Rotate",
-          "x": 0.5791,
-          "y": 0.1043,
+          "x": 0.4833,
+          "y": 0.1213,
           "uniqueID": "id-7193",
           "ioValues": [
             {
@@ -3830,11 +3790,12 @@
             },
             {
               "name": "x-axis degrees",
-              "ioValue": 90
+              "ioValue": 270
             },
             {
               "name": "y-axis degrees",
-              "ioValue": 0
+              "ioValue": 0,
+              "currentEquation": "0"
             },
             {
               "name": "z-axis degrees",
@@ -3880,9 +3841,9 @@
           "ap2ID": "id-3269"
         },
         {
-          "ap2Name": "geometry1",
+          "ap2Name": "Shape 1",
           "ap1ID": "id-3269",
-          "ap2ID": "id-4192"
+          "ap2ID": "id-3724"
         },
         {
           "ap2Name": "geometry",
@@ -3946,11 +3907,6 @@
         },
         {
           "ap2Name": "geometry",
-          "ap1ID": "id-4181",
-          "ap2ID": "id-4196"
-        },
-        {
-          "ap2Name": "geometry",
           "ap1ID": "id-4187",
           "ap2ID": "id-4660"
         },
@@ -3960,24 +3916,9 @@
           "ap2ID": "id-7190"
         },
         {
-          "ap2Name": "Shape 1",
-          "ap1ID": "id-4192",
-          "ap2ID": "id-3724"
-        },
-        {
-          "ap2Name": "geometry2",
-          "ap1ID": "id-4196",
-          "ap2ID": "id-4192"
-        },
-        {
           "ap2Name": "yDist",
           "ap1ID": "id-4708",
           "ap2ID": "id-3269"
-        },
-        {
-          "ap2Name": "yDist",
-          "ap1ID": "id-4708",
-          "ap2ID": "id-4196"
         },
         {
           "ap2Name": "geometry",
