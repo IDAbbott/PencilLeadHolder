@@ -2317,8 +2317,8 @@
             },
             {
               "atomType": "Move",
-              "x": 0.4773,
-              "y": 0.1553,
+              "x": 0.4765,
+              "y": 0.1511,
               "uniqueID": "id-6989",
               "ioValues": [
                 {
@@ -2331,7 +2331,7 @@
                 },
                 {
                   "name": "yDist",
-                  "ioValue": 0
+                  "ioValue": 3
                 },
                 {
                   "name": "zDist",
@@ -2341,8 +2341,8 @@
             },
             {
               "atomType": "GitHubMolecule",
-              "x": 0.195,
-              "y": 0.1766,
+              "x": 0.0992,
+              "y": 0.1553,
               "uniqueID": "id-6990",
               "name": "torus",
               "ioValues": [
@@ -2531,8 +2531,8 @@
             },
             {
               "atomType": "GitHubMolecule",
-              "x": 0.3747,
-              "y": 0.183,
+              "x": 0.2857,
+              "y": 0.1681,
               "uniqueID": "id-6998",
               "name": "ScaleCentered",
               "ioValues": [
@@ -3189,6 +3189,30 @@
                 }
               ],
               "unionType": "Fusion"
+            },
+            {
+              "atomType": "Move",
+              "x": 0.2267,
+              "y": 0.8043,
+              "uniqueID": "id-8464",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "xDist",
+                  "ioValue": 0
+                },
+                {
+                  "name": "yDist",
+                  "ioValue": 0
+                },
+                {
+                  "name": "zDist",
+                  "ioValue": -2
+                }
+              ]
             }
           ],
           "allConnectors": [
@@ -3238,9 +3262,9 @@
               "ap2ID": "id-7121"
             },
             {
-              "ap2Name": "Shape2",
+              "ap2Name": "geometry",
               "ap1ID": "id-7117",
-              "ap2ID": "id-7017"
+              "ap2ID": "id-8464"
             },
             {
               "ap2Name": "number or geometry",
@@ -3286,6 +3310,11 @@
               "ap2Name": "remove",
               "ap1ID": "id-7846",
               "ap2ID": "id-7121"
+            },
+            {
+              "ap2Name": "Shape2",
+              "ap1ID": "id-8464",
+              "ap2ID": "id-7017"
             }
           ],
           "fileTypeVersion": 1
