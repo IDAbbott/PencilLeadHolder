@@ -283,12 +283,12 @@
               "ioValues": [
                 {
                   "name": "minor radius",
-                  "ioValue": 5.6,
-                  "currentEquation": "5.6"
+                  "ioValue": 6.5
                 },
                 {
                   "name": "major radius",
-                  "ioValue": 1.3
+                  "ioValue": 1.3,
+                  "currentEquation": "1.3"
                 }
               ],
               "topLevel": false,
@@ -331,7 +331,7 @@
                   "ioValues": [
                     {
                       "name": "diameter",
-                      "ioValue": 5.6
+                      "ioValue": 6.5
                     }
                   ]
                 },
@@ -510,7 +510,7 @@
                 },
                 {
                   "name": "factor",
-                  "ioValue": 0.47
+                  "ioValue": 0.384
                 },
                 {
                   "name": "center",
@@ -543,7 +543,7 @@
                     },
                     {
                       "name": "factor",
-                      "ioValue": 0.47
+                      "ioValue": 0.384
                     },
                     {
                       "name": "center",
@@ -3511,7 +3511,7 @@
             },
             {
               "name": "yDist",
-              "ioValue": 10
+              "ioValue": 0
             },
             {
               "name": "zDist",
@@ -3521,8 +3521,8 @@
         },
         {
           "atomType": "Assembly",
-          "x": 0.6578,
-          "y": 0.3489,
+          "x": 0.7186,
+          "y": 0.3787,
           "uniqueID": "id-3724",
           "ioValues": [
             {
@@ -3563,7 +3563,7 @@
           "ioValues": [
             {
               "name": "diameter",
-              "ioValue": 16
+              "ioValue": 14
             }
           ]
         },
@@ -3617,8 +3617,8 @@
         },
         {
           "atomType": "Loft",
-          "x": 0.3028,
-          "y": 0.5277,
+          "x": 0.3097,
+          "y": 0.4617,
           "uniqueID": "id-4162",
           "ioValues": [
             {
@@ -3698,8 +3698,8 @@
         },
         {
           "atomType": "Fusion",
-          "x": 0.3918,
-          "y": 0.4277,
+          "x": 0.4217,
+          "y": 0.4383,
           "uniqueID": "id-4181",
           "ioValues": [
             {
@@ -3807,7 +3807,7 @@
           "y": 0.2064,
           "uniqueID": "id-4708",
           "name": "PositionLock",
-          "value": 10
+          "value": 0
         },
         {
           "atomType": "Rotate",
@@ -3963,7 +3963,7 @@
             },
             {
               "name": "yDist",
-              "ioValue": 10
+              "ioValue": 0
             },
             {
               "name": "zDist",
