@@ -3488,8 +3488,8 @@
         },
         {
           "atomType": "Assembly",
-          "x": 0.7186,
-          "y": 0.3787,
+          "x": 0.7169,
+          "y": 0.3851,
           "uniqueID": "id-3724",
           "ioValues": [
             {
@@ -3518,7 +3518,7 @@
           "ioValues": [
             {
               "name": "diameter",
-              "ioValue": 22
+              "ioValue": 20
             }
           ]
         },
@@ -3530,7 +3530,7 @@
           "ioValues": [
             {
               "name": "diameter",
-              "ioValue": 14
+              "ioValue": 15
             }
           ]
         },
@@ -3802,13 +3802,13 @@
         },
         {
           "atomType": "Circle",
-          "x": 0.0967,
-          "y": 0.5957,
+          "x": 0.0941,
+          "y": 0.5787,
           "uniqueID": "id-6971",
           "ioValues": [
             {
               "name": "diameter",
-              "ioValue": 9
+              "ioValue": 13
             }
           ]
         },
