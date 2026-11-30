@@ -509,7 +509,7 @@
                 },
                 {
                   "name": "factor",
-                  "ioValue": 0.4
+                  "ioValue": 0.45
                 },
                 {
                   "name": "center",
@@ -542,7 +542,7 @@
                     },
                     {
                       "name": "factor",
-                      "ioValue": 0.4
+                      "ioValue": 0.45
                     },
                     {
                       "name": "center",
@@ -2542,7 +2542,7 @@
                 },
                 {
                   "name": "factor",
-                  "ioValue": 0.4
+                  "ioValue": 0.45
                 },
                 {
                   "name": "center",
@@ -2575,7 +2575,7 @@
                     },
                     {
                       "name": "factor",
-                      "ioValue": 0.4
+                      "ioValue": 0.45
                     },
                     {
                       "name": "center",
@@ -2912,7 +2912,7 @@
                 },
                 {
                   "name": "height",
-                  "ioValue": 2.7
+                  "ioValue": 2.8
                 }
               ]
             },
@@ -2954,13 +2954,13 @@
             },
             {
               "atomType": "Circle",
-              "x": 0.1035,
-              "y": 0.7149,
+              "x": 0.1027,
+              "y": 0.7043,
               "uniqueID": "id-7829",
               "ioValues": [
                 {
                   "name": "diameter",
-                  "ioValue": 12
+                  "ioValue": 14
                 }
               ]
             },
@@ -2976,14 +2976,14 @@
                 },
                 {
                   "name": "height",
-                  "ioValue": 2.7
+                  "ioValue": 2.8
                 }
               ]
             },
             {
               "atomType": "Move",
-              "x": 0.3952,
-              "y": 0.6723,
+              "x": 0.3961,
+              "y": 0.6574,
               "uniqueID": "id-7836",
               "ioValues": [
                 {
@@ -3022,8 +3022,8 @@
             },
             {
               "atomType": "Difference",
-              "x": 0.7254,
-              "y": 0.4277,
+              "x": 0.7246,
+              "y": 0.4213,
               "uniqueID": "id-8503",
               "ioValues": [
                 {
@@ -3061,7 +3061,7 @@
               "ioValues": [
                 {
                   "name": "diameter",
-                  "ioValue": 9
+                  "ioValue": 8.8
                 }
               ]
             },
@@ -3073,7 +3073,7 @@
               "ioValues": [
                 {
                   "name": "diameter",
-                  "ioValue": 4
+                  "ioValue": 3.8
                 }
               ]
             },
@@ -3158,8 +3158,7 @@
                 },
                 {
                   "name": "y-axis degrees",
-                  "ioValue": 0,
-                  "currentEquation": "0"
+                  "ioValue": 0
                 },
                 {
                   "name": "z-axis degrees",
@@ -3179,8 +3178,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 0,
-                  "currentEquation": "0"
+                  "ioValue": 0
                 },
                 {
                   "name": "yDist",
@@ -3232,13 +3230,11 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 0,
-                  "currentEquation": "0"
+                  "ioValue": 0
                 },
                 {
                   "name": "yDist",
-                  "ioValue": -8,
-                  "currentEquation": "-8"
+                  "ioValue": -8
                 },
                 {
                   "name": "zDist",
@@ -3262,8 +3258,7 @@
                 },
                 {
                   "name": "y-axis degrees",
-                  "ioValue": 0,
-                  "currentEquation": "0"
+                  "ioValue": 0
                 },
                 {
                   "name": "z-axis degrees",
@@ -3911,8 +3906,7 @@
             },
             {
               "name": "y-axis degrees",
-              "ioValue": 0,
-              "currentEquation": "0"
+              "ioValue": 0
             },
             {
               "name": "z-axis degrees",
