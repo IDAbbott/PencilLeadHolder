@@ -64,8 +64,8 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.0727,
-          "y": 0.8149,
+          "x": 0.0761,
+          "y": 0.817,
           "uniqueID": "1eb26007-d7bb-4757-8e8d-a296b7638d29",
           "name": "NegSpace",
           "topLevel": false,
@@ -892,7 +892,7 @@
               "ioValues": [
                 {
                   "name": "diameter",
-                  "ioValue": 10
+                  "ioValue": 10.5
                 }
               ]
             },
@@ -904,7 +904,7 @@
               "ioValues": [
                 {
                   "name": "diameter",
-                  "ioValue": 4
+                  "ioValue": 4.5
                 }
               ]
             },
@@ -2940,8 +2940,8 @@
             },
             {
               "atomType": "Loft",
-              "x": 0.2951,
-              "y": 0.7255,
+              "x": 0.3131,
+              "y": 0.717,
               "uniqueID": "id-7017",
               "ioValues": [
                 {
@@ -3067,7 +3067,7 @@
                 },
                 {
                   "name": "height",
-                  "ioValue": 2.2
+                  "ioValue": 2.7
                 }
               ]
             },
@@ -3093,7 +3093,7 @@
                 },
                 {
                   "name": "zDist",
-                  "ioValue": 11
+                  "ioValue": 10.6
                 }
               ]
             },
@@ -3133,7 +3133,7 @@
                 },
                 {
                   "name": "height",
-                  "ioValue": 2.2
+                  "ioValue": 2.7
                 }
               ]
             },
@@ -3157,7 +3157,7 @@
                 },
                 {
                   "name": "zDist",
-                  "ioValue": 11
+                  "ioValue": 10.6
                 }
               ]
             },
