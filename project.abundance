@@ -3066,8 +3066,8 @@
             },
             {
               "atomType": "Rectangle",
-              "x": 0.1403,
-              "y": 0.4021,
+              "x": 0.1429,
+              "y": 0.3915,
               "uniqueID": "id-7809",
               "ioValues": [
                 {
@@ -3076,6 +3076,72 @@
                 },
                 {
                   "name": "y length",
+                  "ioValue": 3,
+                  "currentEquation": "3"
+                }
+              ]
+            },
+            {
+              "atomType": "Extrude",
+              "x": 0.2403,
+              "y": 0.4021,
+              "uniqueID": "id-7813",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "height",
+                  "ioValue": 2.4
+                }
+              ]
+            },
+            {
+              "atomType": "Move",
+              "x": 0.3403,
+              "y": 0.4021,
+              "uniqueID": "id-7817",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "xDist",
+                  "ioValue": 0,
+                  "currentEquation": "0"
+                },
+                {
+                  "name": "yDist",
+                  "ioValue": 7
+                },
+                {
+                  "name": "zDist",
+                  "ioValue": 10.6
+                }
+              ]
+            },
+            {
+              "atomType": "Circle",
+              "x": 0.1523,
+              "y": 0.4809,
+              "uniqueID": "id-7823",
+              "ioValues": [
+                {
+                  "name": "diameter",
+                  "ioValue": 10
+                }
+              ]
+            },
+            {
+              "atomType": "Circle",
+              "x": 0.1506,
+              "y": 0.5404,
+              "uniqueID": "id-7826",
+              "ioValues": [
+                {
+                  "name": "diameter",
                   "ioValue": 10
                 }
               ]
@@ -3136,6 +3202,16 @@
               "ap2Name": "number or geometry",
               "ap1ID": "id-7121",
               "ap2ID": "id-3005"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-7809",
+              "ap2ID": "id-7813"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-7813",
+              "ap2ID": "id-7817"
             }
           ],
           "fileTypeVersion": 1
