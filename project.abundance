@@ -510,7 +510,7 @@
                 },
                 {
                   "name": "factor",
-                  "ioValue": 0.4
+                  "ioValue": 0.45
                 },
                 {
                   "name": "center",
@@ -543,7 +543,7 @@
                     },
                     {
                       "name": "factor",
-                      "ioValue": 0.4
+                      "ioValue": 0.45
                     },
                     {
                       "name": "center",
@@ -3397,7 +3397,7 @@
           "ioValues": [
             {
               "name": "diameter",
-              "ioValue": 20
+              "ioValue": 22
             }
           ]
         },
@@ -3409,7 +3409,7 @@
           "ioValues": [
             {
               "name": "diameter",
-              "ioValue": 15
+              "ioValue": 16
             }
           ]
         },
@@ -3657,8 +3657,8 @@
         },
         {
           "atomType": "Rotate",
-          "x": 0.2361,
-          "y": 0.0872,
+          "x": 0.2412,
+          "y": 0.1489,
           "uniqueID": "id-4710",
           "ioValues": [
             {
@@ -3687,7 +3687,7 @@
           "ioValues": [
             {
               "name": "diameter",
-              "ioValue": 10
+              "ioValue": 12
             }
           ]
         },
@@ -4049,6 +4049,30 @@
           "ioValue": 0
         }
       ]
+    },
+    {
+      "atomType": "Rotate",
+      "x": 0.2455,
+      "y": 0.1851,
+      "uniqueID": "id-7853",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "x-axis degrees",
+          "ioValue": 0
+        },
+        {
+          "name": "y-axis degrees",
+          "ioValue": 0
+        },
+        {
+          "name": "z-axis degrees",
+          "ioValue": 270
+        }
+      ]
     }
   ],
   "allConnectors": [
@@ -4063,14 +4087,14 @@
       "ap2ID": "3826a40a-f8f6-42cf-851a-41f0e143bd8c"
     },
     {
-      "ap2Name": "geometry",
-      "ap1ID": 1747782793075,
-      "ap2ID": "04493a2b-a51b-4f1d-b1e4-50c9b6d759f6"
-    },
-    {
       "ap2Name": "retain",
       "ap1ID": 1747782793075,
       "ap2ID": "8a23b698-65f3-4961-9df9-89801bbee428"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": 1747782793075,
+      "ap2ID": "id-7853"
     },
     {
       "ap2Name": "geometry",
@@ -4086,6 +4110,11 @@
       "ap2Name": "remove",
       "ap1ID": "cac31f75-8155-461a-bf42-d4ad1af044b2",
       "ap2ID": "8a23b698-65f3-4961-9df9-89801bbee428"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-7853",
+      "ap2ID": "04493a2b-a51b-4f1d-b1e4-50c9b6d759f6"
     }
   ],
   "unitsKey": "MM",
