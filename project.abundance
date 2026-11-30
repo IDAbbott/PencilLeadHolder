@@ -1542,8 +1542,8 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.089,
-          "y": 0.7213,
+          "x": 0.0932,
+          "y": 0.7149,
           "uniqueID": "f9fbaf8e-8ec6-44fd-8703-ac967d3c439b",
           "name": "MainBody",
           "topLevel": false,
@@ -2131,10 +2131,6 @@
                 {
                   "name": "Shape5",
                   "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                  "name": "Shape7",
-                  "ioValue": "__GEOMETRY_INPUT__"
                 }
               ]
             },
@@ -2257,11 +2253,6 @@
               "ap2Name": "geometry",
               "ap1ID": "id-282",
               "ap2ID": "id-288"
-            },
-            {
-              "ap2Name": "Shape7",
-              "ap1ID": "id-288",
-              "ap2ID": "id-5999"
             },
             {
               "ap2Name": "geometry",
