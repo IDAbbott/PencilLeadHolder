@@ -96,7 +96,7 @@
             },
             {
               "atomType": "Extrude",
-              "x": 0.4671,
+              "x": 0.4654,
               "y": 0.3872,
               "uniqueID": "2e35378d-c43f-412a-a947-e6e34faeebfe",
               "ioValues": [
@@ -106,7 +106,7 @@
                 },
                 {
                   "name": "height",
-                  "ioValue": 40
+                  "ioValue": 30
                 }
               ]
             },
@@ -130,7 +130,7 @@
                 },
                 {
                   "name": "zDist",
-                  "ioValue": 17
+                  "ioValue": 20
                 }
               ]
             },
