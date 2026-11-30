@@ -64,8 +64,8 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.0761,
-          "y": 0.817,
+          "x": 0.0744,
+          "y": 0.8085,
           "uniqueID": "1eb26007-d7bb-4757-8e8d-a296b7638d29",
           "name": "NegSpace",
           "topLevel": false,
@@ -892,14 +892,14 @@
               "ioValues": [
                 {
                   "name": "diameter",
-                  "ioValue": 10.5
+                  "ioValue": 9.3
                 }
               ]
             },
             {
               "atomType": "Circle",
-              "x": 0.0701,
-              "y": 0.766,
+              "x": 0.0736,
+              "y": 0.8149,
               "uniqueID": "id-6943",
               "ioValues": [
                 {
@@ -910,8 +910,8 @@
             },
             {
               "atomType": "Move",
-              "x": 0.1702,
-              "y": 0.6553,
+              "x": 0.148,
+              "y": 0.6745,
               "uniqueID": "id-6946",
               "ioValues": [
                 {
@@ -2298,8 +2298,8 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.0539,
-          "y": 0.1511,
+          "x": 0.053,
+          "y": 0.1426,
           "uniqueID": "id-3003",
           "name": "Lock",
           "topLevel": false,
@@ -2909,7 +2909,8 @@
               "ioValues": [
                 {
                   "name": "diameter",
-                  "ioValue": 10
+                  "ioValue": 10,
+                  "currentEquation": "10"
                 }
               ]
             },
@@ -2933,7 +2934,7 @@
                 },
                 {
                   "name": "zDist",
-                  "ioValue": 10
+                  "ioValue": 9
                 }
               ]
             },
@@ -3248,8 +3249,7 @@
                 },
                 {
                   "name": "yDist",
-                  "ioValue": 12.5,
-                  "currentEquation": "12.5"
+                  "ioValue": 11.5
                 },
                 {
                   "name": "zDist",
@@ -3841,7 +3841,7 @@
           "ioValues": [
             {
               "name": "diameter",
-              "ioValue": 12
+              "ioValue": 9
             }
           ]
         },
