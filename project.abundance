@@ -1204,8 +1204,8 @@
             },
             {
               "atomType": "Circle",
-              "x": 0.0685,
-              "y": 0.6519,
+              "x": 0.0667,
+              "y": 0.5936,
               "uniqueID": "df88d9d4-c698-4941-9360-63311afea810",
               "ioValues": [
                 {
@@ -1255,7 +1255,7 @@
                 },
                 {
                   "name": "height",
-                  "ioValue": 8
+                  "ioValue": 9
                 }
               ]
             },
@@ -1267,7 +1267,7 @@
               "ioValues": [
                 {
                   "name": "diameter",
-                  "ioValue": 6.5
+                  "ioValue": 6.8
                 }
               ]
             },
@@ -1369,7 +1369,7 @@
                 },
                 {
                   "name": "zDist",
-                  "ioValue": 6
+                  "ioValue": 7
                 }
               ]
             },
