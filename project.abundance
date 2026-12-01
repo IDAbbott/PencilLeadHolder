@@ -1127,7 +1127,7 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.1411,
+          "x": 0.136,
           "y": 0.9426,
           "uniqueID": "93099069-aceb-4c46-a296-8b3ae8d9e1c9",
           "name": "Stopper",
@@ -1255,7 +1255,7 @@
                 },
                 {
                   "name": "height",
-                  "ioValue": 9
+                  "ioValue": 6
                 }
               ]
             },
@@ -1369,7 +1369,7 @@
                 },
                 {
                   "name": "zDist",
-                  "ioValue": 7
+                  "ioValue": 4
                 }
               ]
             },
