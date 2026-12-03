@@ -1953,18 +1953,6 @@
               ]
             },
             {
-              "atomType": "Circle",
-              "x": 0.0761,
-              "y": 0.9234,
-              "uniqueID": "id-1557",
-              "ioValues": [
-                {
-                  "name": "diameter",
-                  "ioValue": 3
-                }
-              ]
-            },
-            {
               "atomType": "Loft",
               "x": 0.3319,
               "y": 0.2383,
