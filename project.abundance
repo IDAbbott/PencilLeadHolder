@@ -64,8 +64,8 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.0744,
-          "y": 0.8085,
+          "x": 0.0719,
+          "y": 0.8064,
           "uniqueID": "1eb26007-d7bb-4757-8e8d-a296b7638d29",
           "name": "NegSpace",
           "topLevel": false,
@@ -203,6 +203,58 @@
               "x": 0.1531,
               "y": 0.3745,
               "uniqueID": "a7315d5a-1160-4d33-b4fa-3b1c2559b506",
+              "ioValues": [
+                {
+                  "name": "diameter",
+                  "ioValue": 6.5
+                }
+              ]
+            },
+            {
+              "atomType": "Extrude",
+              "x": 0.3054,
+              "y": 0.2298,
+              "uniqueID": "id-10494",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "height",
+                  "ioValue": 30
+                }
+              ]
+            },
+            {
+              "atomType": "Move",
+              "x": 0.4098,
+              "y": 0.2255,
+              "uniqueID": "id-10495",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "xDist",
+                  "ioValue": 0
+                },
+                {
+                  "name": "yDist",
+                  "ioValue": 0
+                },
+                {
+                  "name": "zDist",
+                  "ioValue": 20
+                }
+              ]
+            },
+            {
+              "atomType": "Circle",
+              "x": 0.136,
+              "y": 0.2596,
+              "uniqueID": "id-10496",
               "ioValues": [
                 {
                   "name": "diameter",
@@ -1056,6 +1108,16 @@
               "ap2Name": "geometry",
               "ap1ID": "a7315d5a-1160-4d33-b4fa-3b1c2559b506",
               "ap2ID": "381c52ae-788f-470c-b15a-c92896245226"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-10494",
+              "ap2ID": "id-10495"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-10496",
+              "ap2ID": "id-10494"
             },
             {
               "ap2Name": "Shape2",
@@ -4012,8 +4074,7 @@
             },
             {
               "name": "y-axis degrees",
-              "ioValue": 0,
-              "currentEquation": "0"
+              "ioValue": 0
             },
             {
               "name": "z-axis degrees",
