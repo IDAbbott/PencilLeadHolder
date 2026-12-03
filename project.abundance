@@ -64,7 +64,7 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.0719,
+          "x": 0.071,
           "y": 0.8064,
           "uniqueID": "1eb26007-d7bb-4757-8e8d-a296b7638d29",
           "name": "NegSpace",
@@ -243,7 +243,7 @@
               "ioValues": [
                 {
                   "name": "diameter",
-                  "ioValue": 7
+                  "ioValue": 7.3
                 }
               ]
             },
@@ -468,6 +468,18 @@
                 {
                   "name": "zDist",
                   "ioValue": 4
+                }
+              ]
+            },
+            {
+              "atomType": "Circle",
+              "x": 0.0659,
+              "y": 0.4468,
+              "uniqueID": "id-10643",
+              "ioValues": [
+                {
+                  "name": "diameter",
+                  "ioValue": 6.7
                 }
               ]
             },
@@ -1267,11 +1279,6 @@
               "ap2ID": "381c52ae-788f-470c-b15a-c92896245226"
             },
             {
-              "ap2Name": "geometry",
-              "ap1ID": "a7315d5a-1160-4d33-b4fa-3b1c2559b506",
-              "ap2ID": "id-10507"
-            },
-            {
               "ap2Name": "Shape2",
               "ap1ID": "id-10495",
               "ap2ID": "id-10516"
@@ -1340,6 +1347,11 @@
               "ap2Name": "Shape3",
               "ap1ID": "id-10547",
               "ap2ID": "id-10522"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-10643",
+              "ap2ID": "id-10507"
             },
             {
               "ap2Name": "Shape2",
