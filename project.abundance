@@ -4627,14 +4627,14 @@
             },
             {
               "name": "Part Name",
-              "ioValue": "Main+Plug",
-              "currentEquation": "Main+Plug"
+              "ioValue": "Main+Lock",
+              "currentEquation": "Main+Lock"
             }
           ],
           "type": null,
           "resolution": 96,
           "importIndex": 0,
-          "partName": "Main+Plug"
+          "partName": "Main+Lock"
         },
         {
           "atomType": "Assembly",
