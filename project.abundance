@@ -1513,14 +1513,14 @@
               "ioValues": [
                 {
                   "name": "diameter",
-                  "ioValue": 6.5
+                  "ioValue": 7
                 }
               ]
             },
             {
               "atomType": "Move",
-              "x": 0.2036,
-              "y": 0.4809,
+              "x": 0.1985,
+              "y": 0.4383,
               "uniqueID": "id-10564",
               "ioValues": [
                 {
@@ -1529,7 +1529,8 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 0
+                  "ioValue": 0,
+                  "currentEquation": "0"
                 },
                 {
                   "name": "yDist",
@@ -1537,19 +1538,19 @@
                 },
                 {
                   "name": "zDist",
-                  "ioValue": 0
+                  "ioValue": 2
                 }
               ]
             },
             {
               "atomType": "Circle",
-              "x": 0.071,
-              "y": 0.4809,
+              "x": 0.0719,
+              "y": 0.4128,
               "uniqueID": "id-10565",
               "ioValues": [
                 {
                   "name": "diameter",
-                  "ioValue": 7
+                  "ioValue": 6.5
                 }
               ]
             },
@@ -1565,7 +1566,8 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 0
+                  "ioValue": 0,
+                  "currentEquation": "0"
                 },
                 {
                   "name": "yDist",
@@ -1573,7 +1575,7 @@
                 },
                 {
                   "name": "zDist",
-                  "ioValue": 45
+                  "ioValue": 3
                 }
               ]
             },
@@ -1654,6 +1656,10 @@
                 },
                 {
                   "name": "Shape7",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape8",
                   "ioValue": "__GEOMETRY_INPUT__"
                 }
               ]
@@ -1779,6 +1785,31 @@
               ]
             },
             {
+              "atomType": "Rotate",
+              "x": 0.7169,
+              "y": 0.2553,
+              "uniqueID": "id-10635",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "x-axis degrees",
+                  "ioValue": 180
+                },
+                {
+                  "name": "y-axis degrees",
+                  "ioValue": 0,
+                  "currentEquation": "0"
+                },
+                {
+                  "name": "z-axis degrees",
+                  "ioValue": 0
+                }
+              ]
+            },
+            {
               "atomType": "Circle",
               "x": 0.1232,
               "y": 0.166,
@@ -1820,8 +1851,8 @@
             },
             {
               "atomType": "Color",
-              "x": 0.5629,
-              "y": 0.0809,
+              "x": 0.7211,
+              "y": 0.0872,
               "uniqueID": "id-1213",
               "ioValues": [
                 {
@@ -1850,8 +1881,8 @@
             },
             {
               "atomType": "Move",
-              "x": 0.6972,
-              "y": 0.1043,
+              "x": 0.7964,
+              "y": 0.0979,
               "uniqueID": "id-1231",
               "ioValues": [
                 {
@@ -1860,7 +1891,8 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 20
+                  "ioValue": 20,
+                  "currentEquation": "20"
                 },
                 {
                   "name": "yDist",
@@ -1868,7 +1900,7 @@
                 },
                 {
                   "name": "zDist",
-                  "ioValue": 0
+                  "ioValue": 7
                 }
               ]
             },
@@ -2068,6 +2100,11 @@
               "ap2ID": "id-10573"
             },
             {
+              "ap2Name": "geometry",
+              "ap1ID": "id-10568",
+              "ap2ID": "id-10635"
+            },
+            {
               "ap2Name": "Shape3",
               "ap1ID": "id-10569",
               "ap2ID": "id-10568"
@@ -2094,8 +2131,18 @@
             },
             {
               "ap2Name": "geometry",
+              "ap1ID": "id-10635",
+              "ap2ID": "id-1213"
+            },
+            {
+              "ap2Name": "geometry",
               "ap1ID": "id-1209",
               "ap2ID": "id-1210"
+            },
+            {
+              "ap2Name": "Shape7",
+              "ap1ID": "id-1210",
+              "ap2ID": "id-10568"
             },
             {
               "ap2Name": "Shape 1",
@@ -2111,11 +2158,6 @@
               "ap2Name": "geometry",
               "ap1ID": "id-1213",
               "ap2ID": "id-1231"
-            },
-            {
-              "ap2Name": "geometry",
-              "ap1ID": "id-1214",
-              "ap2ID": "id-1213"
             },
             {
               "ap2Name": "Shape 1",
