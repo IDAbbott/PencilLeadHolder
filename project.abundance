@@ -2692,13 +2692,13 @@
                 },
                 {
                   "atomType": "Circle",
-                  "x": 0.0919,
-                  "y": 0.7996,
+                  "x": 0.0943,
+                  "y": 0.7915,
                   "uniqueID": "a7056b4e-9689-4c0e-89c2-bb53e2853652",
                   "ioValues": [
                     {
                       "name": "diameter",
-                      "ioValue": 14.5
+                      "ioValue": 14.7
                     }
                   ]
                 },
@@ -2795,230 +2795,6 @@
                   ]
                 },
                 {
-                  "atomType": "GitHubMolecule",
-                  "x": 0.4327,
-                  "y": 0.8,
-                  "uniqueID": "id-11496",
-                  "name": "threaded-rod",
-                  "ioValues": [
-                    {
-                      "name": "diameter",
-                      "ioValue": 13
-                    },
-                    {
-                      "name": "Length",
-                      "ioValue": 20,
-                      "currentEquation": "20"
-                    },
-                    {
-                      "name": "pitch",
-                      "ioValue": 1,
-                      "currentEquation": "1"
-                    },
-                    {
-                      "name": "toothside",
-                      "ioValue": 3
-                    }
-                  ],
-                  "topLevel": false,
-                  "allAtoms": [
-                    {
-                      "atomType": "Output",
-                      "x": 0.98,
-                      "y": 0.5,
-                      "uniqueID": "id-11497",
-                      "ioValues": [
-                        {
-                          "name": "number or geometry",
-                          "ioValue": "__GEOMETRY_INPUT__"
-                        }
-                      ]
-                    },
-                    {
-                      "atomType": "Code",
-                      "x": 0.4979,
-                      "y": 0.2826,
-                      "uniqueID": "id-11498",
-                      "ioValues": [
-                        {
-                          "name": "diameter",
-                          "ioValue": 13
-                        },
-                        {
-                          "name": "length",
-                          "ioValue": 20
-                        },
-                        {
-                          "name": "pitch",
-                          "ioValue": 1
-                        },
-                        {
-                          "name": "toothSide",
-                          "ioValue": 3
-                        }
-                      ],
-                      "interpreterVersion": 0,
-                      "code": "const Inputs = [\n  { inputName: \"diameter\", type: \"number\", defaultValue: 10 },\n  { inputName: \"length\", type: \"number\", defaultValue: 30 },\n  { inputName: \"pitch\", type: \"number\", defaultValue: 2 },\n  { inputName: \"toothSide\", type: \"number\", defaultValue: 0.6 }\n];\n\nconst innerRadius = diameter / 2;\n\n// Draw the thread profile: a triangle swept along a helix\nconst drawProfile = (plane, origin) => {\n  const originPlane = new replicad.Plane(origin, [0, 0, -1], plane.zDir);\n  return replicad.draw()\n    .hLine(-toothSide)\n    .polarLine(toothSide, 60)\n    .close()\n    .sketchOnPlane(originPlane);\n};\n\nconst threadHelix = replicad.sketchHelix(\n  pitch,\n  length,\n  innerRadius,\n  [0, 0, 0],\n  [0, 0, 1],\n  false\n);\n\nconst thread = threadHelix.sweepSketch(drawProfile, { frenet: true });\n\n// Main cylinder shaft - rotate 2 degrees to avoid seam collision with thread start\nconst shaft = replicad.makeCylinder(innerRadius, length).rotate(2);\n\n// Fuse with sameFace optimisation to prevent kernel errors at the junction\nconst screw = shaft.fuse(thread, { optimisation: \"sameFace\" });\n\nreturn {\n  geometry: [screw],\n  dimension: \"3D\",\n  tags: [\"screw\"],\n  color: \"#8a8a8a\",\n  plane: null,\n  bom: []\n};"
-                    },
-                    {
-                      "atomType": "Input",
-                      "x": 0.0165,
-                      "y": 0.1,
-                      "uniqueID": "id-11499",
-                      "name": "diameter",
-                      "options": []
-                    },
-                    {
-                      "atomType": "Input",
-                      "x": 0.0165,
-                      "y": 0.16,
-                      "uniqueID": "id-11500",
-                      "name": "Length",
-                      "options": []
-                    },
-                    {
-                      "atomType": "Input",
-                      "x": 0.0165,
-                      "y": 0.22,
-                      "uniqueID": "id-11501",
-                      "name": "pitch",
-                      "options": []
-                    },
-                    {
-                      "atomType": "Input",
-                      "x": 0.0165,
-                      "y": 0.28,
-                      "uniqueID": "id-11502",
-                      "name": "toothside",
-                      "options": []
-                    },
-                    {
-                      "atomType": "Rectangle",
-                      "x": 0.4069,
-                      "y": 0.736,
-                      "uniqueID": "id-11503",
-                      "ioValues": [
-                        {
-                          "name": "x length",
-                          "ioValue": 30
-                        },
-                        {
-                          "name": "y length",
-                          "ioValue": 30
-                        }
-                      ]
-                    },
-                    {
-                      "atomType": "Extrude",
-                      "x": 0.5638,
-                      "y": 0.6398,
-                      "uniqueID": "id-11504",
-                      "ioValues": [
-                        {
-                          "name": "geometry",
-                          "ioValue": "__GEOMETRY_INPUT__"
-                        },
-                        {
-                          "name": "height",
-                          "ioValue": 15
-                        }
-                      ]
-                    },
-                    {
-                      "atomType": "Difference",
-                      "x": 0.7113,
-                      "y": 0.6429,
-                      "uniqueID": "id-11505",
-                      "ioValues": [
-                        {
-                          "name": "retain",
-                          "ioValue": "__GEOMETRY_INPUT__"
-                        },
-                        {
-                          "name": "remove",
-                          "ioValue": "__GEOMETRY_INPUT__"
-                        }
-                      ]
-                    }
-                  ],
-                  "allConnectors": [
-                    {
-                      "ap2Name": "number or geometry",
-                      "ap1ID": "id-11498",
-                      "ap2ID": "id-11497"
-                    },
-                    {
-                      "ap2Name": "remove",
-                      "ap1ID": "id-11498",
-                      "ap2ID": "id-11505"
-                    },
-                    {
-                      "ap2Name": "diameter",
-                      "ap1ID": "id-11499",
-                      "ap2ID": "id-11498"
-                    },
-                    {
-                      "ap2Name": "length",
-                      "ap1ID": "id-11500",
-                      "ap2ID": "id-11498"
-                    },
-                    {
-                      "ap2Name": "pitch",
-                      "ap1ID": "id-11501",
-                      "ap2ID": "id-11498"
-                    },
-                    {
-                      "ap2Name": "toothSide",
-                      "ap1ID": "id-11502",
-                      "ap2ID": "id-11498"
-                    },
-                    {
-                      "ap2Name": "geometry",
-                      "ap1ID": "id-11503",
-                      "ap2ID": "id-11504"
-                    },
-                    {
-                      "ap2Name": "retain",
-                      "ap1ID": "id-11504",
-                      "ap2ID": "id-11505"
-                    }
-                  ],
-                  "parentRepo": {
-                    "contentURL": "https://raw.githubusercontent.com/alzatin/threaded-rod/master/project.abundance?sanitize=true",
-                    "dateCreated": "2026-04-07T16:22:24Z",
-                    "dateModified": "2026-04-08T15:26:55Z",
-                    "description": "A molecule that results in a threaded cylinder",
-                    "forks": 0,
-                    "githubMoleculesUsed": [],
-                    "html_url": "https://github.com/alzatin/threaded-rod",
-                    "lastFoundGit": "2026-12-09T18:23:39.114Z",
-                    "likes": 0,
-                    "owner": "alzatin",
-                    "pngURL": "https://raw.githubusercontent.com/alzatin/threaded-rod/master/project.png?sanitize=true",
-                    "privateRepo": false,
-                    "pullRequests": [],
-                    "ranking": 1,
-                    "readme": "https://raw.githubusercontent.com/alzatin/threaded-rod/master/README.md?sanitize=true",
-                    "searchField": "threaded-rod alzatin a molecule that results in a threaded cylinder hardware thread threading",
-                    "svgURL": "https://raw.githubusercontent.com/alzatin/threaded-rod/master/project.svg?sanitize=true",
-                    "topMoleculeID": "",
-                    "topics": [
-                      "hardware",
-                      "thread",
-                      "threading"
-                    ],
-                    "userRanking": 0,
-                    "userSetAsThumbnail": false,
-                    "yyyy": 2026,
-                    "repoName": "threaded-rod",
-                    "isLocal": false
-                  },
-                  "lastReloadedFromGithubAt": 1796847676156,
-                  "unitsKey": "Unitless",
-                  "fileTypeVersion": 1,
-                  "scaleToProjectUnits": true
-                },
-                {
                   "atomType": "Move",
                   "x": 0.6427,
                   "y": 0.7809,
@@ -3078,20 +2854,229 @@
                   "partName": "UpperBody"
                 },
                 {
-                  "atomType": "Difference",
-                  "x": 0.5844,
-                  "y": 0.5915,
-                  "uniqueID": "id-11870",
+                  "atomType": "GitHubMolecule",
+                  "x": 0.4327,
+                  "y": 0.8,
+                  "uniqueID": "id-11884",
+                  "name": "threaded-rod",
                   "ioValues": [
                     {
-                      "name": "retain",
-                      "ioValue": "__GEOMETRY_INPUT__"
+                      "name": "diameter",
+                      "ioValue": 10,
+                      "currentEquation": "10"
                     },
                     {
-                      "name": "remove",
-                      "ioValue": "__GEOMETRY_INPUT__"
+                      "name": "Length",
+                      "ioValue": 20,
+                      "currentEquation": "20"
+                    },
+                    {
+                      "name": "pitch",
+                      "ioValue": 1,
+                      "currentEquation": "1"
+                    },
+                    {
+                      "name": "toothside",
+                      "ioValue": 3
                     }
-                  ]
+                  ],
+                  "topLevel": false,
+                  "allAtoms": [
+                    {
+                      "atomType": "Output",
+                      "x": 0.98,
+                      "y": 0.5,
+                      "uniqueID": "id-11875",
+                      "ioValues": [
+                        {
+                          "name": "number or geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Code",
+                      "x": 0.4979,
+                      "y": 0.2826,
+                      "uniqueID": "id-11876",
+                      "ioValues": [
+                        {
+                          "name": "diameter",
+                          "ioValue": 10
+                        },
+                        {
+                          "name": "length",
+                          "ioValue": 20
+                        },
+                        {
+                          "name": "pitch",
+                          "ioValue": 1
+                        },
+                        {
+                          "name": "toothSide",
+                          "ioValue": 3
+                        }
+                      ],
+                      "interpreterVersion": 0,
+                      "code": "const Inputs = [\n  { inputName: \"diameter\", type: \"number\", defaultValue: 10 },\n  { inputName: \"length\", type: \"number\", defaultValue: 30 },\n  { inputName: \"pitch\", type: \"number\", defaultValue: 2 },\n  { inputName: \"toothSide\", type: \"number\", defaultValue: 0.6 }\n];\n\nconst innerRadius = diameter / 2;\n\n// Draw the thread profile: a triangle swept along a helix\nconst drawProfile = (plane, origin) => {\n  const originPlane = new replicad.Plane(origin, [0, 0, -1], plane.zDir);\n  return replicad.draw()\n    .hLine(-toothSide)\n    .polarLine(toothSide, 60)\n    .close()\n    .sketchOnPlane(originPlane);\n};\n\nconst threadHelix = replicad.sketchHelix(\n  pitch,\n  length,\n  innerRadius,\n  [0, 0, 0],\n  [0, 0, 1],\n  false\n);\n\nconst thread = threadHelix.sweepSketch(drawProfile, { frenet: true });\n\n// Main cylinder shaft - rotate 2 degrees to avoid seam collision with thread start\nconst shaft = replicad.makeCylinder(innerRadius, length).rotate(2);\n\n// Fuse with sameFace optimisation to prevent kernel errors at the junction\nconst screw = shaft.fuse(thread, { optimisation: \"sameFace\" });\n\nreturn {\n  geometry: [screw],\n  dimension: \"3D\",\n  tags: [\"screw\"],\n  color: \"#8a8a8a\",\n  plane: null,\n  bom: []\n};"
+                    },
+                    {
+                      "atomType": "Input",
+                      "x": 0.0165,
+                      "y": 0.1,
+                      "uniqueID": "id-11877",
+                      "name": "diameter",
+                      "options": []
+                    },
+                    {
+                      "atomType": "Input",
+                      "x": 0.0165,
+                      "y": 0.16,
+                      "uniqueID": "id-11878",
+                      "name": "Length",
+                      "options": []
+                    },
+                    {
+                      "atomType": "Input",
+                      "x": 0.0165,
+                      "y": 0.22,
+                      "uniqueID": "id-11879",
+                      "name": "pitch",
+                      "options": []
+                    },
+                    {
+                      "atomType": "Input",
+                      "x": 0.0165,
+                      "y": 0.28,
+                      "uniqueID": "id-11880",
+                      "name": "toothside",
+                      "options": []
+                    },
+                    {
+                      "atomType": "Rectangle",
+                      "x": 0.4069,
+                      "y": 0.736,
+                      "uniqueID": "id-11881",
+                      "ioValues": [
+                        {
+                          "name": "x length",
+                          "ioValue": 30
+                        },
+                        {
+                          "name": "y length",
+                          "ioValue": 30
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Extrude",
+                      "x": 0.5638,
+                      "y": 0.6398,
+                      "uniqueID": "id-11882",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "height",
+                          "ioValue": 15
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Difference",
+                      "x": 0.7113,
+                      "y": 0.6429,
+                      "uniqueID": "id-11883",
+                      "ioValues": [
+                        {
+                          "name": "retain",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "remove",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    }
+                  ],
+                  "allConnectors": [
+                    {
+                      "ap2Name": "number or geometry",
+                      "ap1ID": "id-11876",
+                      "ap2ID": "id-11875"
+                    },
+                    {
+                      "ap2Name": "remove",
+                      "ap1ID": "id-11876",
+                      "ap2ID": "id-11883"
+                    },
+                    {
+                      "ap2Name": "diameter",
+                      "ap1ID": "id-11877",
+                      "ap2ID": "id-11876"
+                    },
+                    {
+                      "ap2Name": "length",
+                      "ap1ID": "id-11878",
+                      "ap2ID": "id-11876"
+                    },
+                    {
+                      "ap2Name": "pitch",
+                      "ap1ID": "id-11879",
+                      "ap2ID": "id-11876"
+                    },
+                    {
+                      "ap2Name": "toothSide",
+                      "ap1ID": "id-11880",
+                      "ap2ID": "id-11876"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-11881",
+                      "ap2ID": "id-11882"
+                    },
+                    {
+                      "ap2Name": "retain",
+                      "ap1ID": "id-11882",
+                      "ap2ID": "id-11883"
+                    }
+                  ],
+                  "parentRepo": {
+                    "contentURL": "https://raw.githubusercontent.com/alzatin/threaded-rod/master/project.abundance?sanitize=true",
+                    "dateCreated": "2026-04-07T16:22:24Z",
+                    "dateModified": "2026-04-08T15:26:55Z",
+                    "description": "A molecule that results in a threaded cylinder",
+                    "forks": 0,
+                    "githubMoleculesUsed": [],
+                    "html_url": "https://github.com/alzatin/threaded-rod",
+                    "lastFoundGit": "2026-12-09T18:23:39.114Z",
+                    "likes": 0,
+                    "owner": "alzatin",
+                    "pngURL": "https://raw.githubusercontent.com/alzatin/threaded-rod/master/project.png?sanitize=true",
+                    "privateRepo": false,
+                    "pullRequests": [],
+                    "ranking": 1,
+                    "readme": "https://raw.githubusercontent.com/alzatin/threaded-rod/master/README.md?sanitize=true",
+                    "searchField": "threaded-rod alzatin a molecule that results in a threaded cylinder hardware thread threading",
+                    "svgURL": "https://raw.githubusercontent.com/alzatin/threaded-rod/master/project.svg?sanitize=true",
+                    "topMoleculeID": "",
+                    "topics": [
+                      "hardware",
+                      "thread",
+                      "threading"
+                    ],
+                    "userRanking": 0,
+                    "userSetAsThumbnail": false,
+                    "yyyy": 2026,
+                    "repoName": "threaded-rod",
+                    "isLocal": false
+                  },
+                  "lastReloadedFromGithubAt": 1796849787915,
+                  "unitsKey": "Unitless",
+                  "fileTypeVersion": 1,
+                  "scaleToProjectUnits": true
                 },
                 {
                   "atomType": "RegularPolygon",
@@ -3177,9 +3162,9 @@
               ],
               "allConnectors": [
                 {
-                  "ap2Name": "retain",
+                  "ap2Name": "remove",
                   "ap1ID": "2378b5a0-0dad-4a86-8175-1c50a4447c35",
-                  "ap2ID": "id-11870"
+                  "ap2ID": "7c58d01b-4543-4c86-b5b3-9ca35d366d5c"
                 },
                 {
                   "ap2Name": "Shape 1",
@@ -3238,7 +3223,7 @@
                 },
                 {
                   "ap2Name": "retain",
-                  "ap1ID": "id-11496",
+                  "ap1ID": "id-11884",
                   "ap2ID": "id-11494"
                 },
                 {
