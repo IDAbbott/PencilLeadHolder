@@ -2575,8 +2575,8 @@
               "allAtoms": [
                 {
                   "atomType": "Loft",
-                  "x": 0.4735,
-                  "y": 0.6435,
+                  "x": 0.3565,
+                  "y": 0.6468,
                   "uniqueID": "2378b5a0-0dad-4a86-8175-1c50a4447c35",
                   "ioValues": [
                     {
@@ -2676,8 +2676,8 @@
                 },
                 {
                   "atomType": "Difference",
-                  "x": 0.6305,
-                  "y": 0.6191,
+                  "x": 0.7027,
+                  "y": 0.4149,
                   "uniqueID": "7c58d01b-4543-4c86-b5b3-9ca35d366d5c",
                   "ioValues": [
                     {
@@ -2803,19 +2803,21 @@
                   "ioValues": [
                     {
                       "name": "diameter",
-                      "ioValue": 12
+                      "ioValue": 13
                     },
                     {
                       "name": "Length",
-                      "ioValue": 20
+                      "ioValue": 20,
+                      "currentEquation": "20"
                     },
                     {
                       "name": "pitch",
-                      "ioValue": 1
+                      "ioValue": 1,
+                      "currentEquation": "1"
                     },
                     {
                       "name": "toothside",
-                      "ioValue": 2
+                      "ioValue": 3
                     }
                   ],
                   "topLevel": false,
@@ -2840,7 +2842,7 @@
                       "ioValues": [
                         {
                           "name": "diameter",
-                          "ioValue": 12
+                          "ioValue": 13
                         },
                         {
                           "name": "length",
@@ -2852,7 +2854,7 @@
                         },
                         {
                           "name": "toothSide",
-                          "ioValue": 2
+                          "ioValue": 3
                         }
                       ],
                       "interpreterVersion": 0,
@@ -3018,8 +3020,8 @@
                 },
                 {
                   "atomType": "Move",
-                  "x": 0.6444,
-                  "y": 0.7936,
+                  "x": 0.6427,
+                  "y": 0.7809,
                   "uniqueID": "id-11506",
                   "ioValues": [
                     {
@@ -3032,11 +3034,12 @@
                     },
                     {
                       "name": "yDist",
-                      "ioValue": 0
+                      "ioValue": 0,
+                      "currentEquation": "0"
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 20
+                      "ioValue": 0
                     }
                   ]
                 },
@@ -3073,6 +3076,22 @@
                   "resolution": 96,
                   "importIndex": 0,
                   "partName": "UpperBody"
+                },
+                {
+                  "atomType": "Difference",
+                  "x": 0.5844,
+                  "y": 0.5915,
+                  "uniqueID": "id-11870",
+                  "ioValues": [
+                    {
+                      "name": "retain",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "remove",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
                 },
                 {
                   "atomType": "RegularPolygon",
@@ -3158,6 +3177,11 @@
               ],
               "allConnectors": [
                 {
+                  "ap2Name": "retain",
+                  "ap1ID": "2378b5a0-0dad-4a86-8175-1c50a4447c35",
+                  "ap2ID": "id-11870"
+                },
+                {
                   "ap2Name": "Shape 1",
                   "ap1ID": "3508af74-4f5b-4ddf-baf4-3c6ebcb0c73b",
                   "ap2ID": "id-4680"
@@ -3216,11 +3240,6 @@
                   "ap2Name": "retain",
                   "ap1ID": "id-11496",
                   "ap2ID": "id-11494"
-                },
-                {
-                  "ap2Name": "remove",
-                  "ap1ID": "id-11506",
-                  "ap2ID": "7c58d01b-4543-4c86-b5b3-9ca35d366d5c"
                 },
                 {
                   "ap2Name": "geometry",
